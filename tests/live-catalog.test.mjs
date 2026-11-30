@@ -69,3 +69,14 @@ test('separa los colores compuestos de Apple Watch sin cambiar sus importes',()=
  ['Apple Watch Series 11','Jet Black',445],['Apple Watch Series 12','Light Gold',495],['Apple Watch Series 12','Bronze / Gray / Jet Black',545],['Apple Watch SE 3','Starlight',325],['iPhone 17','Otros Colores',1060]]);
  assert.equal(p[0].priceARS,758725);assert.equal(p[0].installments3,346311);assert.equal(p[0].capacity,'46MM');
 });
+
+test('colores celeste, carbón y violeta no se incorporan al modelo',()=>{
+ const csv=[head,...rows,
+ 'REDMI NOTE 17 CELESTE,8/256GB,320,,,,SELLADO,DISPONIBLE',
+ 'SAMSUNG GALAXY A37 5G CARBÓN,8/256GB,455,,,,SELLADO,DISPONIBLE',
+ 'SAMSUNG GALAXY S26 ULTRA WHITE / BLUE / VIOLETA,512GB,1215,,,,SELLADO,DISPONIBLE',
+ 'IPHONE 17 MIST BLUE,256GB,1010,,,,SELLADO,DISPONIBLE'].join('\n');
+ const p=liveCatalog(csv,baseline).products.slice(-4);
+ assert.deepEqual(p.map(p=>[p.model,p.color,p.price]),[
+ ['Redmi Note 17','Light Blue',320],['Samsung Galaxy A37 5G','Charcoal',455],['Samsung Galaxy S26 Ultra','White / Blue / Violet',1215],['iPhone 17','Mist Blue',1010]]);
+});
