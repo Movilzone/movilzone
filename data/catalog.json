@@ -14,9 +14,9 @@
       "offer": false,
       "image": "/assets/products/iphone-11.webp",
       "publicNotes": "",
-      "priceARS": 301500,
-      "installments3": 137630,
-      "installments6": 79312
+      "priceARS": 300600,
+      "installments3": 137222,
+      "installments6": 79077
     },
     {
       "id": "iphone-12-pro-max-256gb-usado",
@@ -32,9 +32,9 @@
       "offer": false,
       "image": "/assets/products/iphone-12-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 971500,
-      "installments3": 443476,
-      "installments6": 255562
+      "priceARS": 968600,
+      "installments3": 442160,
+      "installments6": 254804
     },
     {
       "id": "iphone-13-128gb-usado",
@@ -50,9 +50,9 @@
       "offer": false,
       "image": "/assets/products/iphone-13.webp",
       "publicNotes": "",
-      "priceARS": 586250,
-      "installments3": 267615,
-      "installments6": 154219
+      "priceARS": 584500,
+      "installments3": 266820,
+      "installments6": 153761
     },
     {
       "id": "iphone-13-256gb-usado",
@@ -68,9 +68,9 @@
       "offer": false,
       "image": "/assets/products/iphone-13.webp",
       "publicNotes": "",
-      "priceARS": 653250,
-      "installments3": 298199,
-      "installments6": 171844
+      "priceARS": 651300,
+      "installments3": 297314,
+      "installments6": 171334
     },
     {
       "id": "iphone-13-pro-128gb-usado",
@@ -86,9 +86,9 @@
       "offer": false,
       "image": "/assets/products/iphone-13-pro.webp",
       "publicNotes": "",
-      "priceARS": 703500,
-      "installments3": 321138,
-      "installments6": 185062
+      "priceARS": 701400,
+      "installments3": 320185,
+      "installments6": 184513
     },
     {
       "id": "iphone-13-pro-256gb-usado",
@@ -104,9 +104,9 @@
       "offer": false,
       "image": "/assets/products/iphone-13-pro.webp",
       "publicNotes": "",
-      "priceARS": 854250,
-      "installments3": 389953,
-      "installments6": 224719
+      "priceARS": 851700,
+      "installments3": 388796,
+      "installments6": 224052
     },
     {
       "id": "iphone-13-pro-max-128gb-usado",
@@ -122,9 +122,9 @@
       "offer": false,
       "image": "/assets/products/iphone-13-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 887750,
-      "installments3": 405245,
-      "installments6": 233531
+      "priceARS": 885100,
+      "installments3": 404042,
+      "installments6": 232838
     },
     {
       "id": "iphone-13-pro-max-256gb-usado",
@@ -140,9 +140,9 @@
       "offer": false,
       "image": "/assets/products/iphone-13-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 871000,
-      "installments3": 397599,
-      "installments6": 229125
+      "priceARS": 868400,
+      "installments3": 396419,
+      "installments6": 228445
     },
     {
       "id": "iphone-13-pro-max-512gb-usado",
@@ -158,9 +158,9 @@
       "offer": false,
       "image": "/assets/products/iphone-13-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 1021750,
-      "installments3": 466414,
-      "installments6": 268781
+      "priceARS": 1018700,
+      "installments3": 465030,
+      "installments6": 267983
     },
     {
       "id": "iphone-14-128gb-usado",
@@ -176,9 +176,9 @@
       "offer": false,
       "image": "/assets/products/iphone-14.webp",
       "publicNotes": "",
-      "priceARS": 653250,
-      "installments3": 298199,
-      "installments6": 171844
+      "priceARS": 651300,
+      "installments3": 297314,
+      "installments6": 171334
     },
     {
       "id": "iphone-14-256gb-usado",
@@ -194,9 +194,9 @@
       "offer": false,
       "image": "/assets/products/iphone-14.webp",
       "publicNotes": "",
-      "priceARS": 703500,
-      "installments3": 321138,
-      "installments6": 185062
+      "priceARS": 701400,
+      "installments3": 320185,
+      "installments6": 184513
     },
     {
       "id": "iphone-14-plus-128gb-usado",
@@ -212,9 +212,9 @@
       "offer": false,
       "image": "/assets/products/iphone-14-plus.webp",
       "publicNotes": "",
-      "priceARS": 703500,
-      "installments3": 321138,
-      "installments6": 185062
+      "priceARS": 701400,
+      "installments3": 320185,
+      "installments6": 184513
     },
     {
       "id": "iphone-14-plus-256gb-usado",
@@ -230,9 +230,9 @@
       "offer": false,
       "image": "/assets/products/iphone-14-plus.webp",
       "publicNotes": "",
-      "priceARS": 921250,
-      "installments3": 420537,
-      "installments6": 242343
+      "priceARS": 918500,
+      "installments3": 419289,
+      "installments6": 241624
     },
     {
       "id": "iphone-14-pro-128gb-usado",
@@ -248,9 +248,9 @@
       "offer": false,
       "image": "/assets/products/iphone-14-pro.webp",
       "publicNotes": "",
-      "priceARS": 820750,
-      "installments3": 374660,
-      "installments6": 215906
+      "priceARS": 818300,
+      "installments3": 373549,
+      "installments6": 215265
     },
     {
       "id": "iphone-14-pro-256gb-usado",
@@ -266,9 +266,9 @@
       "offer": false,
       "image": "/assets/products/iphone-14-pro.webp",
       "publicNotes": "",
-      "priceARS": 954750,
-      "installments3": 435829,
-      "installments6": 251156
+      "priceARS": 951900,
+      "installments3": 434536,
+      "installments6": 250411
     },
     {
       "id": "iphone-14-pro-max-128gb-usado",
@@ -284,9 +284,9 @@
       "offer": false,
       "image": "/assets/products/iphone-14-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 1005000,
-      "installments3": 458768,
-      "installments6": 264375
+      "priceARS": 1002000,
+      "installments3": 457407,
+      "installments6": 263590
     },
     {
       "id": "iphone-15-128gb-usado",
@@ -302,9 +302,9 @@
       "offer": false,
       "image": "/assets/products/iphone-15.webp",
       "publicNotes": "",
-      "priceARS": 770500,
-      "installments3": 351722,
-      "installments6": 202687
+      "priceARS": 768200,
+      "installments3": 350678,
+      "installments6": 202086
     },
     {
       "id": "iphone-15-plus-128gb-usado",
@@ -320,9 +320,9 @@
       "offer": false,
       "image": "/assets/products/iphone-15-plus.webp",
       "publicNotes": "",
-      "priceARS": 921250,
-      "installments3": 420537,
-      "installments6": 242343
+      "priceARS": 918500,
+      "installments3": 419289,
+      "installments6": 241624
     },
     {
       "id": "iphone-15-pro-128gb-usado",
@@ -338,9 +338,9 @@
       "offer": false,
       "image": "/assets/products/iphone-15-pro.webp",
       "publicNotes": "",
-      "priceARS": 1055250,
-      "installments3": 481706,
-      "installments6": 277593
+      "priceARS": 1052100,
+      "installments3": 480277,
+      "installments6": 276770
     },
     {
       "id": "iphone-15-pro-256gb-usado",
@@ -356,9 +356,9 @@
       "offer": false,
       "image": "/assets/products/iphone-15-pro.webp",
       "publicNotes": "",
-      "priceARS": 1139000,
-      "installments3": 519937,
-      "installments6": 299625
+      "priceARS": 1135600,
+      "installments3": 518394,
+      "installments6": 298736
     },
     {
       "id": "iphone-15-pro-max-256gb-usado",
@@ -374,9 +374,9 @@
       "offer": false,
       "image": "/assets/products/iphone-15-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 1155750,
-      "installments3": 527583,
-      "installments6": 304031
+      "priceARS": 1152300,
+      "installments3": 526018,
+      "installments6": 303129
     },
     {
       "id": "iphone-16-128gb-usado",
@@ -392,9 +392,9 @@
       "offer": false,
       "image": "/assets/products/iphone-16.webp",
       "publicNotes": "",
-      "priceARS": 1080375,
-      "installments3": 493175,
-      "installments6": 284203
+      "priceARS": 1077150,
+      "installments3": 491712,
+      "installments6": 283359
     },
     {
       "id": "iphone-16-plus-128gb-usado",
@@ -410,9 +410,9 @@
       "offer": false,
       "image": "/assets/products/iphone-16-plus.webp",
       "publicNotes": "",
-      "priceARS": 1189250,
-      "installments3": 542875,
-      "installments6": 312843
+      "priceARS": 1185700,
+      "installments3": 541264,
+      "installments6": 311915
     },
     {
       "id": "iphone-16-pro-128gb-usado",
@@ -428,9 +428,9 @@
       "offer": false,
       "image": "/assets/products/iphone-16-pro.webp",
       "publicNotes": "",
-      "priceARS": 1273000,
-      "installments3": 581106,
-      "installments6": 334875
+      "priceARS": 1269200,
+      "installments3": 579382,
+      "installments6": 333881
     },
     {
       "id": "iphone-16-pro-256gb-usado",
@@ -446,9 +446,9 @@
       "offer": false,
       "image": "/assets/products/iphone-16-pro.webp",
       "publicNotes": "",
-      "priceARS": 1340000,
-      "installments3": 611691,
-      "installments6": 352500
+      "priceARS": 1336000,
+      "installments3": 609875,
+      "installments6": 351454
     },
     {
       "id": "iphone-16-pro-max-256gb-usado",
@@ -464,9 +464,9 @@
       "offer": false,
       "image": "/assets/products/iphone-16-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 1440500,
-      "installments3": 657567,
-      "installments6": 378937
+      "priceARS": 1436200,
+      "installments3": 655616,
+      "installments6": 377813
     },
     {
       "id": "iphone-17-512gb-usado",
@@ -482,9 +482,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17.webp",
       "publicNotes": "",
-      "priceARS": 1691750,
-      "installments3": 772259,
-      "installments6": 445031
+      "priceARS": 1686700,
+      "installments3": 769968,
+      "installments6": 443710
     },
     {
       "id": "iphone-17-pro-256gb-asis",
@@ -500,9 +500,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17-pro.webp",
       "publicNotes": "Condición AS IS. Consultá detalles del equipo antes de comprar.",
-      "priceARS": 1959750,
-      "installments3": 894597,
-      "installments6": 515531
+      "priceARS": 1953900,
+      "installments3": 891943,
+      "installments6": 514001
     },
     {
       "id": "iphone-17-pro-512gb-asis",
@@ -518,9 +518,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17-pro.webp",
       "publicNotes": "Condición AS IS. Consultá detalles del equipo antes de comprar.",
-      "priceARS": 2118875,
-      "installments3": 967236,
-      "installments6": 557390
+      "priceARS": 2112550,
+      "installments3": 964365,
+      "installments6": 555736
     },
     {
       "id": "iphone-17-pro-max-256gb-usado",
@@ -536,9 +536,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 2060250,
-      "installments3": 940474,
-      "installments6": 541968
+      "priceARS": 2054100,
+      "installments3": 937683,
+      "installments6": 540360
     },
     {
       "id": "iphone-15-128gb-black-activado",
@@ -554,9 +554,9 @@
       "offer": false,
       "image": "/assets/products/iphone-15.webp",
       "publicNotes": "Equipo activado. Consultá condición y garantía.",
-      "priceARS": 1239500,
-      "installments3": 565814,
-      "installments6": 326062
+      "priceARS": 1235800,
+      "installments3": 564135,
+      "installments6": 325095
     },
     {
       "id": "iphone-15-128gb-blue-activado",
@@ -572,9 +572,9 @@
       "offer": false,
       "image": "/assets/products/iphone-15.webp",
       "publicNotes": "Equipo activado. Consultá condición y garantía.",
-      "priceARS": 1254575,
-      "installments3": 572695,
-      "installments6": 330028
+      "priceARS": 1250830,
+      "installments3": 570996,
+      "installments6": 329048
     },
     {
       "id": "iphone-16-128gb-blue-black-nuevo",
@@ -590,9 +590,9 @@
       "offer": false,
       "image": "/assets/products/iphone-16.webp",
       "publicNotes": "",
-      "priceARS": 1407000,
-      "installments3": 642275,
-      "installments6": 370125
+      "priceARS": 1402800,
+      "installments3": 640369,
+      "installments6": 369026
     },
     {
       "id": "iphone-16-128gb-white-pink-teal-nuevo",
@@ -608,9 +608,9 @@
       "offer": false,
       "image": "/assets/products/iphone-16.webp",
       "publicNotes": "",
-      "priceARS": 1423750,
-      "installments3": 649921,
-      "installments6": 374531
+      "priceARS": 1419500,
+      "installments3": 647993,
+      "installments6": 373419
     },
     {
       "id": "iphone-17-256gb-white-black-sage-mist-blue-nuevo",
@@ -626,9 +626,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17.webp",
       "publicNotes": "",
-      "priceARS": 1691750,
-      "installments3": 772259,
-      "installments6": 445031
+      "priceARS": 1686700,
+      "installments3": 769968,
+      "installments6": 443710
     },
     {
       "id": "iphone-17-256gb-lavender-nuevo",
@@ -644,9 +644,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17.webp",
       "publicNotes": "",
-      "priceARS": 1700125,
-      "installments3": 776082,
-      "installments6": 447234
+      "priceARS": 1695050,
+      "installments3": 773779,
+      "installments6": 445907
     },
     {
       "id": "iphone-17-pro-512gb-orange-nuevo",
@@ -662,9 +662,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17-pro.webp",
       "publicNotes": "",
-      "priceARS": 2395250,
-      "installments3": 1093397,
-      "installments6": 630093
+      "priceARS": 2388100,
+      "installments3": 1090152,
+      "installments6": 628223
     },
     {
       "id": "iphone-17-pro-max-256gb-orange-nuevo",
@@ -680,9 +680,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 2236125,
-      "installments3": 1020759,
-      "installments6": 588234
+      "priceARS": 2229450,
+      "installments3": 1017730,
+      "installments6": 586488
     },
     {
       "id": "iphone-17-pro-max-256gb-blue-nuevo",
@@ -698,9 +698,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 2252875,
-      "installments3": 1028405,
-      "installments6": 592640
+      "priceARS": 2246150,
+      "installments3": 1025353,
+      "installments6": 590881
     },
     {
       "id": "iphone-17-pro-max-512gb-orange-nuevo",
@@ -716,9 +716,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 2579500,
-      "installments3": 1177504,
-      "installments6": 678562
+      "priceARS": 2571800,
+      "installments3": 1174010,
+      "installments6": 676548
     },
     {
       "id": "iphone-17-pro-max-512gb-blue-nuevo",
@@ -734,9 +734,9 @@
       "offer": false,
       "image": "/assets/products/iphone-17-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 2596250,
-      "installments3": 1185150,
-      "installments6": 682968
+      "priceARS": 2588500,
+      "installments3": 1181634,
+      "installments6": 680941
     },
     {
       "id": "iphone-18-pro-256gb-black-glacier-silver-nuevo",
@@ -752,9 +752,9 @@
       "offer": false,
       "image": "/assets/products/iphone-18-pro.webp",
       "publicNotes": "",
-      "priceARS": 2345000,
-      "installments3": 1070458,
-      "installments6": 616874
+      "priceARS": 2338000,
+      "installments3": 1067282,
+      "installments6": 615044
     },
     {
       "id": "iphone-18-pro-256gb-burgundy-nuevo",
@@ -770,9 +770,9 @@
       "offer": false,
       "image": "/assets/products/iphone-18-pro.webp",
       "publicNotes": "",
-      "priceARS": 2361750,
-      "installments3": 1078105,
-      "installments6": 621281
+      "priceARS": 2354700,
+      "installments3": 1074905,
+      "installments6": 619437
     },
     {
       "id": "iphone-18-pro-512gb-black-nuevo",
@@ -788,9 +788,9 @@
       "offer": false,
       "image": "/assets/products/iphone-18-pro.webp",
       "publicNotes": "",
-      "priceARS": 2680000,
-      "installments3": 1223381,
-      "installments6": 704999
+      "priceARS": 2672000,
+      "installments3": 1219751,
+      "installments6": 702907
     },
     {
       "id": "iphone-18-pro-512gb-burgundy-nuevo",
@@ -806,9 +806,9 @@
       "offer": false,
       "image": "/assets/products/iphone-18-pro.webp",
       "publicNotes": "",
-      "priceARS": 2730250,
-      "installments3": 1246319,
-      "installments6": 718218
+      "priceARS": 2722100,
+      "installments3": 1242621,
+      "installments6": 716087
     },
     {
       "id": "iphone-18-pro-512gb-silver-nuevo",
@@ -824,9 +824,9 @@
       "offer": false,
       "image": "/assets/products/iphone-18-pro.webp",
       "publicNotes": "",
-      "priceARS": 2738625,
-      "installments3": 1250142,
-      "installments6": 720421
+      "priceARS": 2730450,
+      "installments3": 1246433,
+      "installments6": 718283
     },
     {
       "id": "iphone-18-pro-512gb-glacier-nuevo",
@@ -842,9 +842,9 @@
       "offer": false,
       "image": "/assets/products/iphone-18-pro.webp",
       "publicNotes": "",
-      "priceARS": 2763750,
-      "installments3": 1261612,
-      "installments6": 727030
+      "priceARS": 2755500,
+      "installments3": 1257868,
+      "installments6": 724873
     },
     {
       "id": "iphone-18-pro-max-256gb-black-glacier-silver-nuevo",
@@ -860,9 +860,9 @@
       "offer": false,
       "image": "/assets/products/iphone-18-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 2529250,
-      "installments3": 1154566,
-      "installments6": 665343
+      "priceARS": 2521700,
+      "installments3": 1151140,
+      "installments6": 663369
     },
     {
       "id": "iphone-18-pro-max-256gb-burgundy-nuevo",
@@ -878,9 +878,9 @@
       "offer": false,
       "image": "/assets/products/iphone-18-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 2546000,
-      "installments3": 1162212,
-      "installments6": 669749
+      "priceARS": 2538400,
+      "installments3": 1158763,
+      "installments6": 667762
     },
     {
       "id": "iphone-18-pro-max-512gb-glacier-silver-burgundy-nuevo",
@@ -896,9 +896,9 @@
       "offer": false,
       "image": "/assets/products/iphone-18-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 2948000,
-      "installments3": 1345719,
-      "installments6": 775499
+      "priceARS": 2939200,
+      "installments3": 1341726,
+      "installments6": 773198
     },
     {
       "id": "iphone-18-pro-max-512gb-black-nuevo",
@@ -914,9 +914,9 @@
       "offer": false,
       "image": "/assets/products/iphone-18-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 3182500,
-      "installments3": 1452765,
-      "installments6": 837187
+      "priceARS": 3173000,
+      "installments3": 1448454,
+      "installments6": 834702
     },
     {
       "id": "iphone-duo-star-256gb-white-nuevo",
@@ -932,9 +932,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 4271250,
-      "installments3": 1949763,
-      "installments6": 1123593
+      "priceARS": 4258500,
+      "installments3": 1943978,
+      "installments6": 1120258
     },
     {
       "id": "ipad-a16-11-128gb-blue-nuevo",
@@ -950,9 +950,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 946375,
-      "installments3": 432006,
-      "installments6": 248953
+      "priceARS": 943550,
+      "installments3": 430725,
+      "installments6": 248214
     },
     {
       "id": "ipad-a16-11-256gb-nuevo",
@@ -968,9 +968,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 1122250,
-      "installments3": 512291,
-      "installments6": 295218
+      "priceARS": 1118900,
+      "installments3": 510771,
+      "installments6": 294342
     },
     {
       "id": "ipad-air-m4-11-128gb-purple-nuevo",
@@ -986,9 +986,9 @@
       "offer": false,
       "image": "/assets/products/ipad-air-m4-11-starlight.webp",
       "publicNotes": "",
-      "priceARS": 1423750,
-      "installments3": 649921,
-      "installments6": 374531
+      "priceARS": 1419500,
+      "installments3": 647993,
+      "installments6": 373419
     },
     {
       "id": "ipad-air-m4-11-256gb-starlight-nuevo",
@@ -1004,9 +1004,9 @@
       "offer": false,
       "image": "/assets/products/ipad-air-m4-11-starlight.webp",
       "publicNotes": "",
-      "priceARS": 1582875,
-      "installments3": 722559,
-      "installments6": 416390
+      "priceARS": 1578150,
+      "installments3": 720415,
+      "installments6": 415155
     },
     {
       "id": "ipad-air-m4-13-256gb-nuevo",
@@ -1022,9 +1022,9 @@
       "offer": false,
       "image": "/assets/products/ipad-air-m4-13.webp",
       "publicNotes": "",
-      "priceARS": 1901125,
-      "installments3": 867836,
-      "installments6": 500109
+      "priceARS": 1895450,
+      "installments3": 865261,
+      "installments6": 498625
     },
     {
       "id": "macbook-neo-13-8-256gb-nuevo",
@@ -1040,9 +1040,9 @@
       "offer": false,
       "image": "/assets/products/macbook-neo-a18-13-silver.webp",
       "publicNotes": "",
-      "priceARS": 1524250,
-      "installments3": 695798,
-      "installments6": 400968,
+      "priceARS": 1519700,
+      "installments3": 693733,
+      "installments6": 399778,
       "ram": "8 GB"
     },
     {
@@ -1059,9 +1059,9 @@
       "offer": false,
       "image": "/assets/products/macbook-neo-a18-13-silver.webp",
       "publicNotes": "",
-      "priceARS": 1691750,
-      "installments3": 772259,
-      "installments6": 445031,
+      "priceARS": 1686700,
+      "installments3": 769968,
+      "installments6": 443710,
       "ram": "8 GB"
     },
     {
@@ -1078,9 +1078,9 @@
       "offer": false,
       "image": "/assets/products/macbook-m5-13.webp",
       "publicNotes": "",
-      "priceARS": 2412000,
-      "installments3": 1101043,
-      "installments6": 634499,
+      "priceARS": 2404800,
+      "installments3": 1097776,
+      "installments6": 632617,
       "ram": "16 GB"
     },
     {
@@ -1097,9 +1097,9 @@
       "offer": false,
       "image": "/assets/products/macbook-m5-13.webp",
       "publicNotes": "",
-      "priceARS": 2780500,
-      "installments3": 1269258,
-      "installments6": 731437
+      "priceARS": 2772200,
+      "installments3": 1265491,
+      "installments6": 729266
     },
     {
       "id": "macbook-air-m5-15-16gb-512gb-nuevo",
@@ -1115,9 +1115,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 2780500,
-      "installments3": 1269258,
-      "installments6": 731437
+      "priceARS": 2772200,
+      "installments3": 1265491,
+      "installments6": 729266
     },
     {
       "id": "apple-pencil-usb-c-nuevo",
@@ -1133,9 +1133,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 251250,
-      "installments3": 114692,
-      "installments6": 66094
+      "priceARS": 250500,
+      "installments3": 114352,
+      "installments6": 65898
     },
     {
       "id": "apple-pencil-pro-nuevo",
@@ -1151,9 +1151,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 335000,
-      "installments3": 152923,
-      "installments6": 88125
+      "priceARS": 334000,
+      "installments3": 152469,
+      "installments6": 87863
     },
     {
       "id": "airpods-3-nuevo",
@@ -1169,9 +1169,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 276375,
-      "installments3": 126161,
-      "installments6": 72703
+      "priceARS": 275550,
+      "installments3": 125787,
+      "installments6": 72487
     },
     {
       "id": "airpods-4-nuevo",
@@ -1187,9 +1187,9 @@
       "offer": false,
       "image": "/assets/products/airpods-4.webp",
       "publicNotes": "",
-      "priceARS": 326625,
-      "installments3": 149100,
-      "installments6": 85922
+      "priceARS": 325650,
+      "installments3": 148657,
+      "installments6": 85667
     },
     {
       "id": "airpods-4-con-cancelacion-nuevo",
@@ -1205,9 +1205,9 @@
       "offer": false,
       "image": "/assets/products/airpods-4-con-cancelaci-n.webp",
       "publicNotes": "",
-      "priceARS": 385250,
-      "installments3": 175861,
-      "installments6": 101344
+      "priceARS": 384100,
+      "installments3": 175339,
+      "installments6": 101043
     },
     {
       "id": "airpods-pro-3-nuevo",
@@ -1223,9 +1223,9 @@
       "offer": false,
       "image": "/assets/products/airpods-pro-3.webp",
       "publicNotes": "",
-      "priceARS": 477375,
-      "installments3": 217915,
-      "installments6": 125578
+      "priceARS": 475950,
+      "installments3": 217268,
+      "installments6": 125205
     },
     {
       "id": "airpods-5-nuevo",
@@ -1241,9 +1241,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 351750,
-      "installments3": 160569,
-      "installments6": 92531
+      "priceARS": 350700,
+      "installments3": 160092,
+      "installments6": 92257
     },
     {
       "id": "airpods-5-con-carga-inalambrica-con-carga-inalambrica-nuevo",
@@ -1259,9 +1259,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 385250,
-      "installments3": 175861,
-      "installments6": 101344
+      "priceARS": 384100,
+      "installments3": 175339,
+      "installments6": 101043
     },
     {
       "id": "airtag-pack-x4-nuevo",
@@ -1277,9 +1277,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 226125,
-      "installments3": 103223,
-      "installments6": 59484
+      "priceARS": 225450,
+      "installments3": 102916,
+      "installments6": 59308
     },
     {
       "id": "cable-original-nuevo",
@@ -1295,9 +1295,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 33500,
-      "installments3": 15292,
-      "installments6": 8812
+      "priceARS": 33400,
+      "installments3": 15247,
+      "installments6": 8786
     },
     {
       "id": "cargador-apple-20w-nuevo",
@@ -1313,9 +1313,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 41875,
-      "installments3": 19115,
-      "installments6": 11016
+      "priceARS": 41750,
+      "installments3": 19059,
+      "installments6": 10983
     },
     {
       "id": "apple-watch-series-9-40mm-midnight-nuevo",
@@ -1331,9 +1331,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 477375,
-      "installments3": 217915,
-      "installments6": 125578
+      "priceARS": 475950,
+      "installments3": 217268,
+      "installments6": 125205
     },
     {
       "id": "apple-watch-se-3-40mm-starlight-nuevo",
@@ -1349,9 +1349,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 544375,
-      "installments3": 248499,
-      "installments6": 143203
+      "priceARS": 542750,
+      "installments3": 247762,
+      "installments6": 142778
     },
     {
       "id": "apple-watch-se-3-44mm-midnight-nuevo",
@@ -1367,9 +1367,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 594625,
-      "installments3": 271438,
-      "installments6": 156422
+      "priceARS": 592850,
+      "installments3": 270632,
+      "installments6": 155958
     },
     {
       "id": "apple-watch-series-11-42mm-silver-gold-nuevo",
@@ -1385,9 +1385,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 695125,
-      "installments3": 317314,
-      "installments6": 182859
+      "priceARS": 693050,
+      "installments3": 316373,
+      "installments6": 182317
     },
     {
       "id": "apple-watch-series-11-46mm-jet-black-nuevo",
@@ -1403,9 +1403,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 745375,
-      "installments3": 340253,
-      "installments6": 196078
+      "priceARS": 743150,
+      "installments3": 339243,
+      "installments6": 195496
     },
     {
       "id": "apple-watch-series-12-42mm-light-gold-nuevo",
@@ -1421,9 +1421,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 829125,
-      "installments3": 378484,
-      "installments6": 218109
+      "priceARS": 826650,
+      "installments3": 377360,
+      "installments6": 217462
     },
     {
       "id": "apple-watch-series-12-42mm-bronze-black-nuevo",
@@ -1439,9 +1439,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 845875,
-      "installments3": 386130,
-      "installments6": 222515
+      "priceARS": 843350,
+      "installments3": 384984,
+      "installments6": 221855
     },
     {
       "id": "apple-watch-series-12-46mm-bronze-gray-jet-black-nuevo",
@@ -1457,9 +1457,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 912875,
-      "installments3": 416714,
-      "installments6": 240140
+      "priceARS": 910150,
+      "installments3": 415478,
+      "installments6": 239428
     },
     {
       "id": "apple-watch-ultra-3-49mm-ocean-band-black-titanium-nuevo",
@@ -1475,9 +1475,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 1398625,
-      "installments3": 638452,
-      "installments6": 367921
+      "priceARS": 1394450,
+      "installments3": 636557,
+      "installments6": 366830
     },
     {
       "id": "apple-watch-ultra-4-ocean-band-black-titanium-nuevo",
@@ -1493,9 +1493,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 1582875,
-      "installments3": 722559,
-      "installments6": 416390
+      "priceARS": 1578150,
+      "installments3": 720415,
+      "installments6": 415155
     },
     {
       "id": "apple-watch-ultra-4-tml-black-titanium-nuevo",
@@ -1511,9 +1511,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 1666625,
-      "installments3": 760790,
-      "installments6": 438421
+      "priceARS": 1661650,
+      "installments3": 758533,
+      "installments6": 437120
     },
     {
       "id": "motorola-moto-g06-4-64gb-nuevo",
@@ -1529,9 +1529,9 @@
       "offer": false,
       "image": "/assets/products/motorola-moto-g06.webp",
       "publicNotes": "",
-      "priceARS": 268000,
-      "installments3": 122338,
-      "installments6": 70500,
+      "priceARS": 267200,
+      "installments3": 121975,
+      "installments6": 70291,
       "ram": "4 GB"
     },
     {
@@ -1548,9 +1548,9 @@
       "offer": false,
       "image": "/assets/products/motorola-moto-g06.webp",
       "publicNotes": "",
-      "priceARS": 335000,
-      "installments3": 152923,
-      "installments6": 88125,
+      "priceARS": 334000,
+      "installments3": 152469,
+      "installments6": 87863,
       "ram": "4 GB"
     },
     {
@@ -1567,9 +1567,9 @@
       "offer": false,
       "image": "/assets/products/motorola-moto-g17.webp",
       "publicNotes": "",
-      "priceARS": 385250,
-      "installments3": 175861,
-      "installments6": 101344,
+      "priceARS": 384100,
+      "installments3": 175339,
+      "installments6": 101043,
       "ram": "4 GB"
     },
     {
@@ -1586,9 +1586,9 @@
       "offer": false,
       "image": "/assets/products/motorola-moto-g35-5g.webp",
       "publicNotes": "",
-      "priceARS": 402000,
-      "installments3": 183507,
-      "installments6": 105750,
+      "priceARS": 400800,
+      "installments3": 182963,
+      "installments6": 105436,
       "ram": "4 GB"
     },
     {
@@ -1605,9 +1605,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 435500,
-      "installments3": 198799,
-      "installments6": 114562,
+      "priceARS": 434200,
+      "installments3": 198210,
+      "installments6": 114222,
       "ram": "8 GB"
     },
     {
@@ -1624,9 +1624,9 @@
       "offer": false,
       "image": "/assets/products/motorola-moto-g57.webp",
       "publicNotes": "",
-      "priceARS": 510875,
-      "installments3": 233207,
-      "installments6": 134390,
+      "priceARS": 509350,
+      "installments3": 232515,
+      "installments6": 133992,
       "ram": "8 GB"
     },
     {
@@ -1643,9 +1643,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 443875,
-      "installments3": 202622,
-      "installments6": 116765,
+      "priceARS": 442550,
+      "installments3": 202021,
+      "installments6": 116419,
       "ram": "4 GB"
     },
     {
@@ -1662,9 +1662,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 527625,
-      "installments3": 240853,
-      "installments6": 138797,
+      "priceARS": 526050,
+      "installments3": 240138,
+      "installments6": 138385,
       "ram": "4 GB"
     },
     {
@@ -1681,9 +1681,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 594625,
-      "installments3": 271438,
-      "installments6": 156422,
+      "priceARS": 592850,
+      "installments3": 270632,
+      "installments6": 155958,
       "ram": "8 GB"
     },
     {
@@ -1700,9 +1700,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 603000,
-      "installments3": 275261,
-      "installments6": 158625,
+      "priceARS": 601200,
+      "installments3": 274444,
+      "installments6": 158154,
       "ram": "8 GB"
     },
     {
@@ -1719,9 +1719,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 611375,
-      "installments3": 279084,
-      "installments6": 160828,
+      "priceARS": 609550,
+      "installments3": 278256,
+      "installments6": 160351,
       "ram": "8 GB"
     },
     {
@@ -1738,9 +1738,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 653250,
-      "installments3": 298199,
-      "installments6": 171844,
+      "priceARS": 651300,
+      "installments3": 297314,
+      "installments6": 171334,
       "ram": "12 GB"
     },
     {
@@ -1757,9 +1757,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 661625,
-      "installments3": 302022,
-      "installments6": 174047,
+      "priceARS": 659650,
+      "installments3": 301126,
+      "installments6": 173530,
       "ram": "8 GB"
     },
     {
@@ -1776,9 +1776,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 536000,
-      "installments3": 244676,
-      "installments6": 141000,
+      "priceARS": 534400,
+      "installments3": 243950,
+      "installments6": 140581,
       "ram": "8 GB"
     },
     {
@@ -1795,9 +1795,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 603000,
-      "installments3": 275261,
-      "installments6": 158625,
+      "priceARS": 601200,
+      "installments3": 274444,
+      "installments6": 158154,
       "ram": "8 GB"
     },
     {
@@ -1814,9 +1814,9 @@
       "offer": false,
       "image": "/assets/products/motorola-edge-60-pro.webp",
       "publicNotes": "",
-      "priceARS": 753750,
-      "installments3": 344076,
-      "installments6": 198281,
+      "priceARS": 751500,
+      "installments3": 343055,
+      "installments6": 197693,
       "ram": "8 GB"
     },
     {
@@ -1833,9 +1833,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 753750,
-      "installments3": 344076,
-      "installments6": 198281,
+      "priceARS": 751500,
+      "installments3": 343055,
+      "installments6": 197693,
       "ram": "12 GB"
     },
     {
@@ -1852,9 +1852,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 795625,
-      "installments3": 363191,
-      "installments6": 209297,
+      "priceARS": 793250,
+      "installments3": 362114,
+      "installments6": 208676,
       "ram": "8 GB"
     },
     {
@@ -1871,9 +1871,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 368500,
-      "installments3": 168215,
-      "installments6": 96937,
+      "priceARS": 367400,
+      "installments3": 167716,
+      "installments6": 96650,
       "ram": "4 GB"
     },
     {
@@ -1890,9 +1890,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a17.webp",
       "publicNotes": "",
-      "priceARS": 410375,
-      "installments3": 187330,
-      "installments6": 107953,
+      "priceARS": 409150,
+      "installments3": 186774,
+      "installments6": 107633,
       "ram": "4 GB"
     },
     {
@@ -1909,9 +1909,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a17.webp",
       "publicNotes": "",
-      "priceARS": 443875,
-      "installments3": 202622,
-      "installments6": 116765,
+      "priceARS": 442550,
+      "installments3": 202021,
+      "installments6": 116419,
       "ram": "4 GB"
     },
     {
@@ -1928,9 +1928,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a17-5g.webp",
       "publicNotes": "",
-      "priceARS": 418750,
-      "installments3": 191153,
-      "installments6": 110156,
+      "priceARS": 417500,
+      "installments3": 190586,
+      "installments6": 109829,
       "ram": "4 GB"
     },
     {
@@ -1947,9 +1947,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a17.webp",
       "publicNotes": "",
-      "priceARS": 435500,
-      "installments3": 198799,
-      "installments6": 114562,
+      "priceARS": 434200,
+      "installments3": 198210,
+      "installments6": 114222,
       "ram": "6 GB"
     },
     {
@@ -1966,9 +1966,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a17-5g.webp",
       "publicNotes": "",
-      "priceARS": 644875,
-      "installments3": 294376,
-      "installments6": 169640,
+      "priceARS": 642950,
+      "installments3": 293503,
+      "installments6": 169137,
       "ram": "8 GB"
     },
     {
@@ -1985,9 +1985,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 485750,
-      "installments3": 221738,
-      "installments6": 127781,
+      "priceARS": 484300,
+      "installments3": 221080,
+      "installments6": 127402,
       "ram": "6 GB"
     },
     {
@@ -2004,9 +2004,9 @@
       "offer": false,
       "image": "/assets/products/colors/samsung-galaxy-a27-5g-black.webp",
       "publicNotes": "",
-      "priceARS": 686750,
-      "installments3": 313491,
-      "installments6": 180656,
+      "priceARS": 684700,
+      "installments3": 312561,
+      "installments6": 180120,
       "ram": "8 GB"
     },
     {
@@ -2023,9 +2023,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a27-5g.webp",
       "publicNotes": "",
-      "priceARS": 711875,
-      "installments3": 324961,
-      "installments6": 187265,
+      "priceARS": 709750,
+      "installments3": 323996,
+      "installments6": 186710,
       "ram": "8 GB"
     },
     {
@@ -2042,9 +2042,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 653250,
-      "installments3": 298199,
-      "installments6": 171844,
+      "priceARS": 651300,
+      "installments3": 297314,
+      "installments6": 171334,
       "ram": "8 GB"
     },
     {
@@ -2061,9 +2061,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a37-5g.webp",
       "publicNotes": "",
-      "priceARS": 711875,
-      "installments3": 324961,
-      "installments6": 187265,
+      "priceARS": 709750,
+      "installments3": 323996,
+      "installments6": 186710,
       "ram": "8 GB"
     },
     {
@@ -2080,9 +2080,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a37-5g.webp",
       "publicNotes": "",
-      "priceARS": 745375,
-      "installments3": 340253,
-      "installments6": 196078,
+      "priceARS": 743150,
+      "installments3": 339243,
+      "installments6": 195496,
       "ram": "8 GB"
     },
     {
@@ -2099,9 +2099,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a37-5g.webp",
       "publicNotes": "",
-      "priceARS": 762125,
-      "installments3": 347899,
-      "installments6": 200484,
+      "priceARS": 759850,
+      "installments3": 346867,
+      "installments6": 199889,
       "ram": "8 GB"
     },
     {
@@ -2118,9 +2118,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a56-5g.webp",
       "publicNotes": "",
-      "priceARS": 762125,
-      "installments3": 347899,
-      "installments6": 200484,
+      "priceARS": 759850,
+      "installments3": 346867,
+      "installments6": 199889,
       "ram": "8 GB"
     },
     {
@@ -2137,9 +2137,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 820750,
-      "installments3": 374660,
-      "installments6": 215906,
+      "priceARS": 818300,
+      "installments3": 373549,
+      "installments6": 215265,
       "ram": "12 GB"
     },
     {
@@ -2156,9 +2156,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 795625,
-      "installments3": 363191,
-      "installments6": 209297,
+      "priceARS": 793250,
+      "installments3": 362114,
+      "installments6": 208676,
       "ram": "8 GB"
     },
     {
@@ -2175,9 +2175,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-a57-5g.webp",
       "publicNotes": "",
-      "priceARS": 837500,
-      "installments3": 382307,
-      "installments6": 220312,
+      "priceARS": 835000,
+      "installments3": 381172,
+      "installments6": 219659,
       "ram": "8 GB"
     },
     {
@@ -2194,9 +2194,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-s25-ultra.webp",
       "publicNotes": "",
-      "priceARS": 1599625,
-      "installments3": 730206,
-      "installments6": 420796,
+      "priceARS": 1594850,
+      "installments3": 728039,
+      "installments6": 419548,
       "ram": "12 GB"
     },
     {
@@ -2213,9 +2213,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-s26.webp",
       "publicNotes": "",
-      "priceARS": 1247875,
-      "installments3": 569637,
-      "installments6": 328265,
+      "priceARS": 1244150,
+      "installments3": 567946,
+      "installments6": 327291,
       "ram": "12 GB"
     },
     {
@@ -2232,9 +2232,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-s26.webp",
       "publicNotes": "",
-      "priceARS": 1390250,
-      "installments3": 634629,
-      "installments6": 365718,
+      "priceARS": 1386100,
+      "installments3": 632746,
+      "installments6": 364633,
       "ram": "12 GB"
     },
     {
@@ -2251,9 +2251,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-s26-ultra.webp",
       "publicNotes": "",
-      "priceARS": 1809000,
-      "installments3": 825782,
-      "installments6": 475874,
+      "priceARS": 1803600,
+      "installments3": 823332,
+      "installments6": 474462,
       "ram": "12 GB"
     },
     {
@@ -2270,9 +2270,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-s26-ultra.webp",
       "publicNotes": "",
-      "priceARS": 2035125,
-      "installments3": 929005,
-      "installments6": 535359,
+      "priceARS": 2029050,
+      "installments3": 926248,
+      "installments6": 533770,
       "ram": "12 GB"
     },
     {
@@ -2289,9 +2289,9 @@
       "offer": false,
       "image": "/assets/products/samsung-galaxy-s26-ultra.webp",
       "publicNotes": "",
-      "priceARS": 2051875,
-      "installments3": 936651,
-      "installments6": 539765,
+      "priceARS": 2045750,
+      "installments3": 933872,
+      "installments6": 538163,
       "ram": "12 GB"
     },
     {
@@ -2308,9 +2308,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 2763750,
-      "installments3": 1261612,
-      "installments6": 727030
+      "priceARS": 2755500,
+      "installments3": 1257868,
+      "installments6": 724873
     },
     {
       "id": "redmi-14c-8-256gb-nuevo",
@@ -2326,9 +2326,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 326625,
-      "installments3": 149100,
-      "installments6": 85922,
+      "priceARS": 325650,
+      "installments3": 148657,
+      "installments6": 85667,
       "ram": "8 GB"
     },
     {
@@ -2345,9 +2345,9 @@
       "offer": false,
       "image": "/assets/products/redmi-15c.webp",
       "publicNotes": "",
-      "priceARS": 368500,
-      "installments3": 168215,
-      "installments6": 96937,
+      "priceARS": 367400,
+      "installments3": 167716,
+      "installments6": 96650,
       "ram": "4 GB"
     },
     {
@@ -2364,9 +2364,9 @@
       "offer": false,
       "image": "/assets/products/redmi-15c.webp",
       "publicNotes": "",
-      "priceARS": 368500,
-      "installments3": 168215,
-      "installments6": 96937,
+      "priceARS": 367400,
+      "installments3": 167716,
+      "installments6": 96650,
       "ram": "4 GB"
     },
     {
@@ -2383,9 +2383,9 @@
       "offer": false,
       "image": "/assets/products/redmi-15c.webp",
       "publicNotes": "",
-      "priceARS": 402000,
-      "installments3": 183507,
-      "installments6": 105750,
+      "priceARS": 400800,
+      "installments3": 182963,
+      "installments6": 105436,
       "ram": "8 GB"
     },
     {
@@ -2402,9 +2402,9 @@
       "offer": false,
       "image": "/assets/products/redmi-17.webp",
       "publicNotes": "",
-      "priceARS": 385250,
-      "installments3": 175861,
-      "installments6": 101344,
+      "priceARS": 384100,
+      "installments3": 175339,
+      "installments6": 101043,
       "ram": "4 GB"
     },
     {
@@ -2421,9 +2421,9 @@
       "offer": false,
       "image": "/assets/products/redmi-17.webp",
       "publicNotes": "",
-      "priceARS": 452250,
-      "installments3": 206446,
-      "installments6": 118969,
+      "priceARS": 450900,
+      "installments3": 205833,
+      "installments6": 118616,
       "ram": "4 GB"
     },
     {
@@ -2440,9 +2440,9 @@
       "offer": false,
       "image": "/assets/products/redmi-17.webp",
       "publicNotes": "",
-      "priceARS": 494125,
-      "installments3": 225561,
-      "installments6": 129984,
+      "priceARS": 492650,
+      "installments3": 224892,
+      "installments6": 129599,
       "ram": "6 GB"
     },
     {
@@ -2459,9 +2459,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 485750,
-      "installments3": 221738,
-      "installments6": 127781,
+      "priceARS": 484300,
+      "installments3": 221080,
+      "installments6": 127402,
       "ram": "12 GB"
     },
     {
@@ -2478,9 +2478,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 569500,
-      "installments3": 259968,
-      "installments6": 149812,
+      "priceARS": 567800,
+      "installments3": 259197,
+      "installments6": 149368,
       "ram": "12 GB"
     },
     {
@@ -2497,9 +2497,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-15.webp",
       "publicNotes": "",
-      "priceARS": 427125,
-      "installments3": 194976,
-      "installments6": 112359,
+      "priceARS": 425850,
+      "installments3": 194398,
+      "installments6": 112026,
       "ram": "6 GB"
     },
     {
@@ -2516,9 +2516,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-15.webp",
       "publicNotes": "",
-      "priceARS": 552750,
-      "installments3": 252322,
-      "installments6": 145406,
+      "priceARS": 551100,
+      "installments3": 251574,
+      "installments6": 144975,
       "ram": "8 GB"
     },
     {
@@ -2535,9 +2535,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-15-pro.webp",
       "publicNotes": "",
-      "priceARS": 603000,
-      "installments3": 275261,
-      "installments6": 158625,
+      "priceARS": 601200,
+      "installments3": 274444,
+      "installments6": 158154,
       "ram": "8 GB"
     },
     {
@@ -2554,9 +2554,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-15-pro.webp",
       "publicNotes": "",
-      "priceARS": 628125,
-      "installments3": 286730,
-      "installments6": 165234,
+      "priceARS": 626250,
+      "installments3": 285879,
+      "installments6": 164744,
       "ram": "8 GB"
     },
     {
@@ -2573,9 +2573,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-15-pro-5g.webp",
       "publicNotes": "",
-      "priceARS": 678375,
-      "installments3": 309668,
-      "installments6": 178453,
+      "priceARS": 676350,
+      "installments3": 308749,
+      "installments6": 177923,
       "ram": "8 GB"
     },
     {
@@ -2592,9 +2592,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-15-pro-5g.webp",
       "publicNotes": "",
-      "priceARS": 628125,
-      "installments3": 286730,
-      "installments6": 165234,
+      "priceARS": 626250,
+      "installments3": 285879,
+      "installments6": 164744,
       "ram": "12 GB"
     },
     {
@@ -2611,9 +2611,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-15-pro-5g.webp",
       "publicNotes": "",
-      "priceARS": 678375,
-      "installments3": 309668,
-      "installments6": 178453,
+      "priceARS": 676350,
+      "installments3": 308749,
+      "installments6": 177923,
       "ram": "8 GB"
     },
     {
@@ -2630,9 +2630,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-15-pro-5g.webp",
       "publicNotes": "",
-      "priceARS": 737000,
-      "installments3": 336430,
-      "installments6": 193875,
+      "priceARS": 734800,
+      "installments3": 335431,
+      "installments6": 193299,
       "ram": "8 GB"
     },
     {
@@ -2649,9 +2649,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-15-pro-5g.webp",
       "publicNotes": "",
-      "priceARS": 770500,
-      "installments3": 351722,
-      "installments6": 202687,
+      "priceARS": 768200,
+      "installments3": 350678,
+      "installments6": 202086,
       "ram": "12 GB"
     },
     {
@@ -2668,9 +2668,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-15-pro-plus.webp",
       "publicNotes": "",
-      "priceARS": 862625,
-      "installments3": 393776,
-      "installments6": 226922,
+      "priceARS": 860050,
+      "installments3": 392607,
+      "installments6": 226248,
       "ram": "12 GB"
     },
     {
@@ -2687,9 +2687,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-17.webp",
       "publicNotes": "",
-      "priceARS": 452250,
-      "installments3": 206446,
-      "installments6": 118969,
+      "priceARS": 450900,
+      "installments3": 205833,
+      "installments6": 118616,
       "ram": "4 GB"
     },
     {
@@ -2706,9 +2706,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-17.webp",
       "publicNotes": "",
-      "priceARS": 485750,
-      "installments3": 221738,
-      "installments6": 127781,
+      "priceARS": 484300,
+      "installments3": 221080,
+      "installments6": 127402,
       "ram": "6 GB"
     },
     {
@@ -2725,9 +2725,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-17.webp",
       "publicNotes": "",
-      "priceARS": 510875,
-      "installments3": 233207,
-      "installments6": 134390,
+      "priceARS": 509350,
+      "installments3": 232515,
+      "installments6": 133992,
       "ram": "6 GB"
     },
     {
@@ -2744,9 +2744,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-17.webp",
       "publicNotes": "",
-      "priceARS": 544375,
-      "installments3": 248499,
-      "installments6": 143203,
+      "priceARS": 542750,
+      "installments3": 247762,
+      "installments6": 142778,
       "ram": "8 GB"
     },
     {
@@ -2763,9 +2763,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-17.webp",
       "publicNotes": "",
-      "priceARS": 536000,
-      "installments3": 244676,
-      "installments6": 141000,
+      "priceARS": 534400,
+      "installments3": 243950,
+      "installments6": 140581,
       "ram": "8 GB"
     },
     {
@@ -2782,9 +2782,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 594625,
-      "installments3": 271438,
-      "installments6": 156422,
+      "priceARS": 592850,
+      "installments3": 270632,
+      "installments6": 155958,
       "ram": "6 GB"
     },
     {
@@ -2801,9 +2801,9 @@
       "offer": false,
       "image": "/assets/products/redmi-note-17-pro-5g.webp",
       "publicNotes": "",
-      "priceARS": 703500,
-      "installments3": 321138,
-      "installments6": 185062,
+      "priceARS": 701400,
+      "installments3": 320185,
+      "installments6": 184513,
       "ram": "8 GB"
     },
     {
@@ -2820,9 +2820,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 804000,
-      "installments3": 367014,
-      "installments6": 211500,
+      "priceARS": 801600,
+      "installments3": 365925,
+      "installments6": 210872,
       "ram": "8 GB"
     },
     {
@@ -2839,9 +2839,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 854250,
-      "installments3": 389953,
-      "installments6": 224719,
+      "priceARS": 851700,
+      "installments3": 388796,
+      "installments6": 224052,
       "ram": "8 GB"
     },
     {
@@ -2858,9 +2858,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 921250,
-      "installments3": 420537,
-      "installments6": 242343,
+      "priceARS": 918500,
+      "installments3": 419289,
+      "installments6": 241624,
       "ram": "8 GB"
     },
     {
@@ -2877,9 +2877,9 @@
       "offer": false,
       "image": "/assets/products/xiaomi-17t.webp",
       "publicNotes": "",
-      "priceARS": 1105500,
-      "installments3": 504645,
-      "installments6": 290812,
+      "priceARS": 1102200,
+      "installments3": 503147,
+      "installments6": 289949,
       "ram": "12 GB"
     },
     {
@@ -2896,9 +2896,9 @@
       "offer": false,
       "image": "/assets/products/xiaomi-17t.webp",
       "publicNotes": "",
-      "priceARS": 1147375,
-      "installments3": 523760,
-      "installments6": 301828,
+      "priceARS": 1143950,
+      "installments3": 522206,
+      "installments6": 300932,
       "ram": "12 GB"
     },
     {
@@ -2915,9 +2915,9 @@
       "offer": false,
       "image": "/assets/products/poco-c85.webp",
       "publicNotes": "",
-      "priceARS": 402000,
-      "installments3": 183507,
-      "installments6": 105750,
+      "priceARS": 400800,
+      "installments3": 182963,
+      "installments6": 105436,
       "ram": "8 GB"
     },
     {
@@ -2934,9 +2934,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 443875,
-      "installments3": 202622,
-      "installments6": 116765,
+      "priceARS": 442550,
+      "installments3": 202021,
+      "installments6": 116419,
       "ram": "6 GB"
     },
     {
@@ -2953,9 +2953,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 494125,
-      "installments3": 225561,
-      "installments6": 129984,
+      "priceARS": 492650,
+      "installments3": 224892,
+      "installments6": 129599,
       "ram": "8 GB"
     },
     {
@@ -2972,9 +2972,9 @@
       "offer": false,
       "image": "/assets/products/poco-m8-pro.webp",
       "publicNotes": "",
-      "priceARS": 603000,
-      "installments3": 275261,
-      "installments6": 158625,
+      "priceARS": 601200,
+      "installments3": 274444,
+      "installments6": 158154,
       "ram": "8 GB"
     },
     {
@@ -2991,9 +2991,9 @@
       "offer": false,
       "image": "/assets/products/poco-m8-pro.webp",
       "publicNotes": "",
-      "priceARS": 653250,
-      "installments3": 298199,
-      "installments6": 171844,
+      "priceARS": 651300,
+      "installments3": 297314,
+      "installments6": 171334,
       "ram": "12 GB"
     },
     {
@@ -3010,9 +3010,9 @@
       "offer": false,
       "image": "/assets/products/poco-x8-pro.webp",
       "publicNotes": "",
-      "priceARS": 728625,
-      "installments3": 332607,
-      "installments6": 191672,
+      "priceARS": 726450,
+      "installments3": 331620,
+      "installments6": 191103,
       "ram": "8 GB"
     },
     {
@@ -3029,9 +3029,9 @@
       "offer": false,
       "image": "/assets/products/poco-x8-pro.webp",
       "publicNotes": "",
-      "priceARS": 804000,
-      "installments3": 367014,
-      "installments6": 211500,
+      "priceARS": 801600,
+      "installments3": 365925,
+      "installments6": 210872,
       "ram": "8 GB"
     },
     {
@@ -3048,9 +3048,9 @@
       "offer": false,
       "image": "/assets/products/poco-x8-pro.webp",
       "publicNotes": "",
-      "priceARS": 904500,
-      "installments3": 412891,
-      "installments6": 237937,
+      "priceARS": 901800,
+      "installments3": 411666,
+      "installments6": 237231,
       "ram": "12 GB"
     },
     {
@@ -3067,9 +3067,9 @@
       "offer": false,
       "image": "/assets/products/poco-x8-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 1055250,
-      "installments3": 481706,
-      "installments6": 277593,
+      "priceARS": 1052100,
+      "installments3": 480277,
+      "installments6": 276770,
       "ram": "12 GB"
     },
     {
@@ -3086,9 +3086,9 @@
       "offer": false,
       "image": "/assets/products/poco-x8-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 1155750,
-      "installments3": 527583,
-      "installments6": 304031,
+      "priceARS": 1152300,
+      "installments3": 526018,
+      "installments6": 303129,
       "ram": "12 GB"
     },
     {
@@ -3105,9 +3105,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 58625,
-      "installments3": 26761,
-      "installments6": 15422
+      "priceARS": 58450,
+      "installments3": 26682,
+      "installments6": 15376
     },
     {
       "id": "cargador-original-carga-rapida-45w-nuevo",
@@ -3123,9 +3123,9 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 83750,
-      "installments3": 38231,
-      "installments6": 22031
+      "priceARS": 83500,
+      "installments3": 38117,
+      "installments6": 21966
     },
     {
       "id": "ps5-digital-825-gb-nuevo",
@@ -3141,13 +3141,13 @@
       "offer": false,
       "image": "",
       "publicNotes": "",
-      "priceARS": 1423750,
-      "installments3": 649921,
-      "installments6": 374531
+      "priceARS": 1419500,
+      "installments3": 647993,
+      "installments6": 373419
     }
   ],
   "sourceLabel": "Actualizada · 03/12/2026",
-  "checkedAt": "2026-12-04T08:58:29.665Z",
+  "checkedAt": "2026-12-04T20:33:25.891Z",
   "live": false,
   "sourceMode": "scheduled-sheet"
 }
