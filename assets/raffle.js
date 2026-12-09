@@ -427,7 +427,57 @@
     });
   }
 
+  function bindStandaloneChrome() {
+    if ($('product-grid')) return; // index.html already binds header/contact in app.js
+    if ($('year')) $('year').textContent = new Date().getFullYear();
+
+    $('menu-toggle')?.addEventListener('click', () => {
+      const open = $('main-nav')?.classList.toggle('open');
+      $('menu-toggle')?.setAttribute('aria-expanded', String(Boolean(open)));
+    });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        $('main-nav')?.classList.remove('open');
+        $('menu-toggle')?.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    document.addEventListener('click', event => {
+      if (!event.target.closest('.header') || event.target.closest('nav a, nav button[data-contact]')) {
+        $('main-nav')?.classList.remove('open');
+        $('menu-toggle')?.setAttribute('aria-expanded', 'false');
+      }
+
+      const btn = event.target.closest('[data-contact],[data-close]');
+      if (!btn) return;
+
+      if (btn.dataset.close) $(btn.dataset.close)?.close();
+      if (btn.dataset.contact !== undefined) {
+        const msg = btn.dataset.contact;
+        if (/^549\d{10}$/.test(whatsappNumber)) {
+          window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+        } else if ($('contact-dialog')) {
+          $('contact-message').value = msg;
+          $('copy-feedback').textContent = '';
+          if (!$('contact-dialog').open) $('contact-dialog').showModal();
+        }
+      }
+    });
+
+    $('copy-message')?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText($('contact-message').value);
+        $('copy-feedback').textContent = 'Mensaje copiado con éxito.';
+      } catch {
+        $('contact-message')?.select();
+        $('copy-feedback').textContent = 'Seleccioná el texto y copialo para enviarlo.';
+      }
+    });
+  }
+
   async function init() {
+    bindStandaloneChrome();
     const section = $('sorteo');
     if (!section) return;
 
