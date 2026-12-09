@@ -14,7 +14,7 @@
     "priceARS": 30000,
     "alias": "MOVILZONE.MP",
     "holder": "FRANCO EMMANUEL GABRIEL MACENA",
-    "drawCondition": "Se sortea al completarse los 100 números (00 al 99)",
+    "drawCondition": "Al venderse los 100 números",
     "reservationHours": 4,
     "endpoint": "https://script.google.com/macros/s/AKfycbxlbLab3voNeAdGWEOtvYyMDh93mNEK9VSM8IWFi2xD-vKZtwXFU-U9eGwasd6Kd5hB/exec"
   }
