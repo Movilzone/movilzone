@@ -533,6 +533,7 @@ body{font-family:Arial,Helvetica,sans-serif}.shell{max-width:1240px}.topline{bac
   border: 1px solid #dbe4f2;
   border-radius: 22px;
   padding: 26px;
+  min-width: 0;
 }
 
 .raffle-toolbar {
@@ -640,13 +641,14 @@ body{font-family:Arial,Helvetica,sans-serif}.shell{max-width:1240px}.topline{bac
   padding: 4px;
 }
 
-.raffle-num:hover:not(:disabled) {
+.raffle-num:not(.is-selected):not(:disabled):hover {
   border-color: var(--blue);
   transform: translateY(-2px);
   background: #f0f6ff;
 }
 
-.raffle-num.is-selected {
+.raffle-num.is-selected,
+.raffle-num.is-selected:hover:not(:disabled) {
   background: var(--blue);
   border-color: var(--blue);
   color: #ffffff;
@@ -1037,13 +1039,44 @@ body{font-family:Arial,Helvetica,sans-serif}.shell{max-width:1240px}.topline{bac
   color: #ffffff;
 }
 
+#raffle-random {
+  white-space: nowrap;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.raffle-page .floating-contact {
+  display: none;
+}
+
 .raffle-page-section {
-  padding-top: 44px;
+  padding-top: 28px;
   border-top: 0;
 }
 
 .raffle-back-bar {
-  margin-bottom: 18px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 640px) {
+  .raffle-legend {
+    gap: 8px 12px;
+    font-size: 11px;
+  }
+  .raffle-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .raffle-toolbar-actions {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+  }
+  .raffle-search {
+    flex: 1;
+    min-width: 0;
+    width: 0;
+  }
 }
 
 .raffle-back-bar .text-link {
@@ -1074,5 +1107,194 @@ body{font-family:Arial,Helvetica,sans-serif}.shell{max-width:1240px}.topline{bac
   }
   .raffle-teaser .button {
     width: 100%;
+  }
+}
+
+
+/* =========================================================
+   TEMÁTICA NAVIDEÑA Y BOTÓN FLOTANTE PAPÁ NOEL
+   ========================================================= */
+
+.topline-holiday {
+  background: linear-gradient(90deg, #240c14 0%, #0e251c 50%, #240c14 100%);
+  border-bottom: 1px solid rgba(251, 191, 36, 0.28);
+  color: #e5e7eb;
+}
+
+.topline-holiday a {
+  color: #fde68a;
+}
+
+.nav-holiday-link {
+  color: #fde68a !important;
+  font-weight: 700;
+}
+
+.hero-holiday {
+  position: relative;
+  background:
+    radial-gradient(circle at 14% 18%, rgba(220, 38, 38, 0.20), transparent 40%),
+    radial-gradient(circle at 86% 16%, rgba(16, 185, 129, 0.16), transparent 42%),
+    #0d1119;
+}
+
+.holiday-snow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.38;
+  background-image:
+    radial-gradient(2px 2px at 12% 20%, #ffffff 60%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 28% 55%, #fde68a 60%, transparent 100%),
+    radial-gradient(2px 2px at 45% 15%, #ffffff 60%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 66% 42%, #ffffff 60%, transparent 100%),
+    radial-gradient(2.5px 2.5px at 82% 26%, #ffffff 60%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 91% 68%, #fde68a 60%, transparent 100%),
+    radial-gradient(2px 2px at 20% 82%, #ffffff 60%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 56% 78%, #ffffff 60%, transparent 100%);
+  background-size: 420px 420px;
+  animation: holiday-snowfall 18s linear infinite;
+}
+
+@keyframes holiday-snowfall {
+  from { background-position: 0 0; }
+  to { background-position: 80px 420px; }
+}
+
+.hero-holiday .hero {
+  position: relative;
+  z-index: 1;
+  padding-block: 54px 92px;
+}
+
+.raffle-teaser-holiday {
+  background:
+    radial-gradient(circle at 92% 18%, rgba(251, 191, 36, 0.16), transparent 42%),
+    linear-gradient(135deg, #1a0d14 0%, #0f1c19 52%, #0f1725 100%);
+  border-color: rgba(251, 191, 36, 0.42);
+}
+
+.raffle-teaser-holiday .eyebrow {
+  color: #fde68a;
+}
+
+.button-holiday {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+  color: #ffffff;
+  border-color: rgba(251, 191, 36, 0.45);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.32);
+}
+
+.button-holiday:hover {
+  background: linear-gradient(135deg, #b91c1c, #991b1b);
+}
+
+.badge-holiday {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+  color: #ffffff;
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+}
+
+.raffle-showcase-holiday {
+  border-color: #f3d6d6;
+  box-shadow: 0 14px 36px rgba(185, 28, 28, 0.08);
+}
+
+@keyframes holiday-santa-pulse {
+  0% { box-shadow: 0 10px 26px rgba(185, 28, 28, 0.38), 0 0 0 0 rgba(220, 38, 38, 0.55); }
+  70% { box-shadow: 0 10px 26px rgba(185, 28, 28, 0.38), 0 0 0 14px rgba(220, 38, 38, 0); }
+  100% { box-shadow: 0 10px 26px rgba(185, 28, 28, 0.38), 0 0 0 0 rgba(220, 38, 38, 0); }
+}
+
+.floating-raffle {
+  position: fixed;
+  z-index: 15;
+  left: 23px;
+  bottom: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 8px 18px 8px 9px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+  border: 2px solid #fbbf24;
+  color: #ffffff;
+  text-decoration: none;
+  animation: holiday-santa-pulse 2.4s infinite;
+  transition: transform 0.16s ease, filter 0.16s ease;
+}
+
+.floating-raffle:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.floating-raffle-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: inset 0 0 0 1px rgba(220, 38, 38, 0.18);
+}
+
+.floating-raffle-copy {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.floating-raffle-copy small {
+  font-size: 9.5px;
+  font-weight: 750;
+  letter-spacing: 0.9px;
+  color: #fde68a;
+}
+
+.floating-raffle-copy strong {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #ffffff;
+  margin-top: 2px;
+}
+
+@media (max-width: 560px) {
+  .topline-holiday > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+  .topline-holiday > div > span {
+    display: none;
+  }
+  .floating-raffle {
+    left: 14px;
+    bottom: 78px;
+    padding: 6px 14px 6px 7px;
+    gap: 9px;
+  }
+  .floating-raffle-avatar {
+    width: 34px;
+    height: 34px;
+  }
+  .floating-raffle-avatar svg {
+    width: 28px;
+    height: 28px;
+  }
+  .floating-raffle-copy small {
+    font-size: 8.5px;
+  }
+  .floating-raffle-copy strong {
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holiday-snow,
+  .floating-raffle {
+    animation: none;
   }
 }
