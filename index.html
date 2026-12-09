@@ -77,6 +77,7 @@
       <nav id="main-nav" aria-label="Principal">
         <a href="#equipos">Equipos</a>
         <a href="#ofertas">Ofertas</a>
+        <a href="#sorteo">Sorteo iPhone</a>
         <a href="#servicio-tecnico">Servicio técnico</a>
         <a href="#opiniones">Opiniones</a>
         <a href="#local">El local</a>
@@ -101,6 +102,7 @@
             <a href="#equipos/apple">iPhone nuevos →</a>
             <a href="#equipos/used">iPhone usados →</a>
             <a href="#equipos/android">Android →</a>
+            <a href="#sorteo">Sorteo iPhone 18 Pro →</a>
             <a href="#servicio-tecnico">Reparaciones →</a>
           </div>
           <div class="hero-footnote">
@@ -290,6 +292,166 @@
           <p>Próximamente, nuestras ofertas de equipos.</p>
           <button class="text-link" data-contact="Hola, estoy viendo la sección de ofertas de Movil Zone. ¿Qué ofertas de equipos tienen disponibles?">Consultar ofertas <span aria-hidden="true">↗</span></button>
         </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN SORTEO IPHONE 18 PRO 256 GB -->
+    <section class="section raffle-section" id="sorteo" aria-labelledby="raffle-title">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SORTEO EXCLUSIVO · MOVIL ZONE + APPLE ZONE</p>
+            <h2 id="raffle-title">Ganá un iPhone 18 Pro 256 GB<span>.</span></h2>
+          </div>
+          <p>Elegí tu número del 00 al 99,<br>transferí y enviá tu comprobante.</p>
+        </div>
+
+        <div class="raffle-showcase">
+          <div class="raffle-prize-media">
+            <span class="badge-pill badge-new">✨ SORTEO ACTIVO</span>
+            <img id="raffle-prize-image" src="assets/products/iphone-18-pro.webp" alt="iPhone 18 Pro 256 GB del sorteo" width="720" height="720" loading="lazy">
+          </div>
+          <div class="raffle-prize-info">
+            <p class="eyebrow">PREMIO PRINCIPAL</p>
+            <h3 id="raffle-model-title">iPhone 18 Pro · 256 GB</h3>
+            <p class="raffle-subtitle" id="raffle-subtitle">Nuevo en caja sellada · Garantía oficial</p>
+
+            <div class="raffle-stats">
+              <div class="raffle-stat">
+                <span>Valor del número</span>
+                <strong id="raffle-price-label">$ 30.000</strong>
+              </div>
+              <div class="raffle-stat">
+                <span>Cantidad total</span>
+                <strong id="raffle-total-label">100 números (00–99)</strong>
+              </div>
+              <div class="raffle-stat">
+                <span>Cuándo se sortea</span>
+                <strong id="raffle-draw-label">Al venderse los 100 números</strong>
+              </div>
+            </div>
+
+            <div class="raffle-progress-wrap" aria-live="polite">
+              <div class="raffle-progress-head">
+                <span id="raffle-availability-text">Cargando disponibilidad…</span>
+                <strong id="raffle-progress-pct">0%</strong>
+              </div>
+              <div class="raffle-progress-bar">
+                <div class="raffle-progress-fill" id="raffle-progress-fill" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <ol class="raffle-steps">
+              <li><b>1</b> Elegí uno o más números disponibles en la grilla.</li>
+              <li><b>2</b> Transferí el total al alias <strong>MOVILZONE.MP</strong>.</li>
+              <li><b>3</b> Tocá reservar y enviá el comprobante por WhatsApp.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="raffle-workspace">
+          <div class="raffle-grid-panel">
+            <div class="raffle-toolbar">
+              <div class="raffle-filter-group" role="group" aria-label="Filtrar números">
+                <button type="button" class="raffle-filter-btn" data-raffle-filter="all" aria-pressed="true">Todos (<span id="raffle-count-all">100</span>)</button>
+                <button type="button" class="raffle-filter-btn" data-raffle-filter="available" aria-pressed="false">Disponibles (<span id="raffle-count-available">100</span>)</button>
+              </div>
+              <div class="raffle-toolbar-actions">
+                <label class="sr-only" for="raffle-search">Buscar número</label>
+                <input type="search" id="raffle-search" class="raffle-search" placeholder="Buscar N° (ej. 07)" maxlength="3" autocomplete="off">
+                <button type="button" class="button button-outline button-small" id="raffle-random">🎲 Al azar</button>
+              </div>
+            </div>
+
+            <div class="raffle-legend" aria-label="Referencias de estado">
+              <span><i class="dot-available"></i> Disponible</span>
+              <span><i class="dot-selected"></i> Elegido</span>
+              <span><i class="dot-reserved"></i> Reservado</span>
+              <span><i class="dot-paid"></i> Ocupado</span>
+            </div>
+
+            <p class="raffle-sync-status" id="raffle-sync-status" aria-live="polite"></p>
+            <div class="raffle-grid" id="raffle-grid" role="group" aria-label="Números del sorteo del 00 al 99"></div>
+          </div>
+
+          <aside class="raffle-checkout" aria-label="Resumen y reserva de números">
+            <div class="raffle-checkout-header">
+              <p class="eyebrow">TU PARTICIPACIÓN</p>
+              <h3>Confirmá tu número</h3>
+            </div>
+
+            <div class="raffle-selected-box">
+              <div class="raffle-selected-head">
+                <span>Números elegidos</span>
+                <button type="button" class="raffle-clear-btn" id="raffle-clear" hidden>Limpiar ×</button>
+              </div>
+              <div class="raffle-chips" id="raffle-chips">
+                <p class="raffle-empty-selection">Tocá uno o más números disponibles en la grilla.</p>
+              </div>
+              <div class="raffle-total-row">
+                <span>Total a transferir</span>
+                <strong id="raffle-total-amount">$ 0</strong>
+              </div>
+            </div>
+
+            <div class="raffle-payment-box">
+              <p class="raffle-payment-title">Datos para transferencia</p>
+              <div class="raffle-bank-row">
+                <div>
+                  <small>Alias</small>
+                  <strong id="raffle-alias">MOVILZONE.MP</strong>
+                </div>
+                <button type="button" class="button button-small button-outline" id="raffle-copy-alias">Copiar alias</button>
+              </div>
+              <p class="raffle-copy-feedback" id="raffle-copy-feedback" aria-live="polite"></p>
+              <div class="raffle-holder-row">
+                <small>Titular de la cuenta</small>
+                <strong id="raffle-holder">FRANCO EMMANUEL GABRIEL MACENA</strong>
+              </div>
+            </div>
+
+            <form class="raffle-form" id="raffle-form" novalidate>
+              <label for="raffle-name">Tu nombre y apellido</label>
+              <input id="raffle-name" name="nombre" placeholder="Ej.: Juan Pérez" maxlength="80" required>
+
+              <label for="raffle-phone">Tu WhatsApp</label>
+              <input id="raffle-phone" name="whatsapp" type="tel" placeholder="Ej.: 223 555 1234" maxlength="30" required>
+
+              <label for="raffle-ig">Tu Instagram (opcional)</label>
+              <input id="raffle-ig" name="instagram" placeholder="Ej.: @juanperez" maxlength="60">
+
+              <label class="raffle-terms-check">
+                <input type="checkbox" id="raffle-terms" required>
+                <span>Acepto las <a href="#raffle-rules">bases del sorteo</a> y entiendo que el número se confirma al enviar el comprobante por WhatsApp.</span>
+              </label>
+
+              <p class="raffle-form-error" id="raffle-form-error" role="alert" hidden></p>
+
+              <button type="submit" class="button raffle-submit-btn" id="raffle-submit">
+                Reservar y enviar comprobante por WhatsApp <span aria-hidden="true">↗</span>
+              </button>
+            </form>
+
+            <div class="raffle-confirmation" id="raffle-confirmation" hidden aria-live="polite">
+              <h4>¡Números reservados!</h4>
+              <p id="raffle-confirmation-text"></p>
+              <a class="button" id="raffle-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer">
+                Abrir WhatsApp y enviar comprobante ↗
+              </a>
+            </div>
+          </aside>
+        </div>
+
+        <details class="raffle-rules" id="raffle-rules">
+          <summary>Ver bases y condiciones del sorteo iPhone 18 Pro 256 GB</summary>
+          <div class="raffle-rules-body">
+            <p><strong>1. Organizador y premio:</strong> Movil Zone + Apple Zone (Alberti 1797, Mar del Plata) organiza el sorteo de 1 (un) iPhone 18 Pro de 256 GB nuevo en caja sellada.</p>
+            <p><strong>2. Participación y valor:</strong> Participan 100 números correlativos del <strong>00 al 99</strong>. Cada número tiene un valor de <strong>$ 30.000 ARS</strong>. Una misma persona puede adquirir más de un número.</p>
+            <p><strong>3. Reserva y confirmación de pago:</strong> Al reservar desde la web, el número queda bloqueado temporalmente como <em>Reservado</em> por hasta <span id="raffle-hours-label">4</span> horas. La participación queda confirmada únicamente tras transferir al alias <strong>MOVILZONE.MP</strong> (Titular: <strong>FRANCO EMMANUEL GABRIEL MACENA</strong>), enviar el comprobante por WhatsApp al <strong>+54 9 223 660-6864</strong> y recibir la confirmación de acreditación. Si el comprobante no se envía dentro del plazo, la reserva caduca automáticamente y el número vuelve a estar disponible.</p>
+            <p><strong>4. Fecha y transparencia del sorteo:</strong> El sorteo se realizará una vez vendidos y confirmados la totalidad de los 100 números (00 al 99). Se notificará previamente el día, horario y modalidad a todos los participantes confirmados y se transmitirá/publicará en <strong>@movilzone.mdp</strong>.</p>
+            <p><strong>5. Entrega y descargo:</strong> El premio se retira en nuestro local de Alberti 1797 (Mar del Plata) o se coordina envío asegurado con el ganador. Apple Inc., Meta/Instagram y WhatsApp no patrocinan, avalan ni administran este sorteo.</p>
+          </div>
+        </details>
       </div>
     </section>
 
@@ -562,6 +724,7 @@
       <p><strong>3. Descargo de responsabilidad sobre marcas:</strong> Apple, iPhone, iPad, MacBook, AirPods, Samsung, Motorola y demás marcas comerciales, logotipos o nombres registrados mencionados en este sitio pertenecen a sus respectivos titulares y se utilizan únicamente con fines ilustrativos para informar la compatibilidad y origen de los productos. Movil Zone y Apple Zone es un comercio y servicio técnico multimarca independiente, sin afiliación oficial ni patrocinio de Apple Inc. ni de los fabricantes citados.</p>
       <p><strong>4. Servicio técnico:</strong> El diagnóstico inicial en nuestro local de Alberti 1797 es sin cargo. El presupuesto definitivo y el tiempo estimado de reparación se confirman tras la inspección técnica presencial del equipo en nuestro laboratorio.</p>
       <p><strong>5. Atención al cliente y Defensa del Consumidor:</strong> Ante cualquier duda, consulta o reclamo podés acercarte a Alberti 1797 o escribirnos por WhatsApp. Para conocer tus derechos como consumidor, visitá la <a href="https://www.argentina.gob.ar/produccion/defensadelconsumidor" target="_blank" rel="noopener noreferrer">Dirección Nacional de Defensa del Consumidor</a> de la República Argentina.</p>
+      <p><strong>6. Sorteo promocional iPhone 18 Pro 256 GB:</strong> La reserva de números en la sección <a href="#sorteo">Sorteo iPhone</a> no procesa pagos automáticos en el sitio. Toda participación se valida exclusivamente mediante transferencia bancaria al alias informado y envío del comprobante por WhatsApp.</p>
     </div>
   </footer>
 
@@ -607,5 +770,6 @@
   <!-- SCRIPTS -->
   <script src="data/catalog-fallback.js"></script>
   <script src="assets/app.js?v=20261021-sync" defer></script>
+  <script src="assets/raffle.js" defer></script>
 </body>
 </html>
