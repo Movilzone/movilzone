@@ -1298,3 +1298,310 @@ body{font-family:Arial,Helvetica,sans-serif}.shell{max-width:1240px}.topline{bac
     animation: none;
   }
 }
+
+
+/* =========================================================
+   LUCES NAVIDEÑAS Y PORTADA PRINCIPAL DEL SORTEO
+   ========================================================= */
+
+.christmas-lights {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  list-style: none;
+  margin: 0;
+  padding: 0 12px;
+  height: 36px;
+  overflow: hidden;
+  pointer-events: none;
+  position: relative;
+  z-index: 2;
+  background: radial-gradient(100% 18px at 50% 0, rgba(255, 255, 255, 0.08), transparent);
+}
+
+.christmas-lights li {
+  position: relative;
+  width: 12px;
+  height: 18px;
+  border-radius: 50% 50% 55% 55%;
+  margin-top: 8px;
+  flex-shrink: 0;
+}
+
+.christmas-lights li::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  background: #273244;
+}
+
+.christmas-lights li::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 6px;
+  width: 48px;
+  height: 12px;
+  border-bottom: 2px solid #2b384d;
+  border-radius: 50%;
+}
+
+.christmas-lights li:last-child::after {
+  display: none;
+}
+
+.christmas-lights li:nth-child(4n+1) {
+  background: #ef4444;
+  box-shadow: 0 4px 16px 3px rgba(239, 68, 68, 0.8);
+  animation: bulb-glow-a 2.1s infinite ease-in-out;
+}
+
+.christmas-lights li:nth-child(4n+2) {
+  background: #fbbf24;
+  box-shadow: 0 4px 16px 3px rgba(251, 191, 36, 0.82);
+  animation: bulb-glow-b 2.4s infinite ease-in-out;
+}
+
+.christmas-lights li:nth-child(4n+3) {
+  background: #10b981;
+  box-shadow: 0 4px 16px 3px rgba(16, 185, 129, 0.78);
+  animation: bulb-glow-a 2.7s infinite ease-in-out;
+}
+
+.christmas-lights li:nth-child(4n+4) {
+  background: #60a5fa;
+  box-shadow: 0 4px 16px 3px rgba(96, 165, 250, 0.8);
+  animation: bulb-glow-b 1.9s infinite ease-in-out;
+}
+
+@keyframes bulb-glow-a {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.42; transform: scale(0.92); filter: brightness(0.75); }
+}
+
+@keyframes bulb-glow-b {
+  0%, 100% { opacity: 0.45; transform: scale(0.92); filter: brightness(0.78); }
+  50% { opacity: 1; transform: scale(1.04); filter: brightness(1.15); }
+}
+
+.sorteo-lights-bar {
+  background: #0d1119;
+  border-bottom: 1px solid rgba(251, 191, 36, 0.25);
+}
+
+.holiday-raffle-stage {
+  position: relative;
+  overflow: hidden;
+  color: #f7f9fd;
+  background:
+    radial-gradient(circle at 18% 24%, rgba(220, 38, 38, 0.30), transparent 44%),
+    radial-gradient(circle at 84% 22%, rgba(16, 185, 129, 0.24), transparent 46%),
+    radial-gradient(circle at 52% 90%, rgba(251, 191, 36, 0.14), transparent 46%),
+    #0b0f18;
+  border-bottom: 1px solid rgba(251, 191, 36, 0.28);
+}
+
+.holiday-raffle-hero {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.1fr 0.92fr;
+  align-items: center;
+  gap: 48px;
+  padding-block: 24px 86px;
+}
+
+.holiday-raffle-copy .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fde68a;
+  font-size: 10.5px;
+  letter-spacing: 1.6px;
+  margin-bottom: 14px;
+}
+
+.holiday-raffle-copy .eyebrow > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ef4444;
+  box-shadow: 0 0 10px #ef4444;
+}
+
+.holiday-raffle-copy h1 {
+  font-size: clamp(48px, 5.8vw, 82px);
+  font-weight: 760;
+  line-height: 1.0;
+  letter-spacing: -0.06em;
+  color: #ffffff;
+}
+
+.holiday-raffle-copy h1 em {
+  color: #fbbf24;
+  font-style: normal;
+}
+
+.holiday-raffle-copy .hero-description {
+  color: #cbd5e1;
+  max-width: 490px;
+  margin-top: 22px;
+}
+
+.holiday-raffle-copy .hero-description strong {
+  color: #ffffff;
+}
+
+.holiday-raffle-copy .text-link {
+  color: #e2e8f0;
+}
+
+.holiday-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.holiday-hero-pills span {
+  font-size: 12px;
+  font-weight: 600;
+  color: #f8fafc;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  padding: 7px 14px;
+}
+
+.holiday-raffle-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  color: var(--ink);
+  border: 2px solid rgba(251, 191, 36, 0.65);
+  border-radius: 26px;
+  padding: 24px;
+  box-shadow: 0 26px 65px rgba(0, 0, 0, 0.45);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.holiday-raffle-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 32px 75px rgba(0, 0, 0, 0.55);
+}
+
+.holiday-raffle-card .badge-pill {
+  top: 18px;
+  left: 18px;
+}
+
+.holiday-raffle-card-img {
+  height: 300px;
+  border-radius: 18px;
+  background: radial-gradient(ellipse at 50% 45%, #ffffff, #eef3fb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.holiday-raffle-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.holiday-raffle-card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-top: 18px;
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.holiday-raffle-card-foot small {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--muted);
+}
+
+.holiday-raffle-card-foot strong {
+  display: block;
+  font-size: 19px;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-top: 3px;
+}
+
+.holiday-raffle-price {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.holiday-raffle-price b {
+  display: block;
+  font-size: 28px;
+  letter-spacing: -0.04em;
+  color: #dc2626;
+  margin-top: 2px;
+}
+
+.hero h2 {
+  font-size: clamp(54px, 5.5vw, 82px);
+  font-weight: 760;
+  line-height: 0.98;
+  letter-spacing: -0.065em;
+}
+
+.hero h2 em {
+  color: #79a9ff;
+  font-style: normal;
+}
+
+@media (max-width: 900px) {
+  .holiday-raffle-hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-block: 24px 44px;
+  }
+  .holiday-raffle-card-img {
+    height: 240px;
+  }
+}
+
+@media (max-width: 560px) {
+  .christmas-lights li:nth-child(n+13) {
+    display: none;
+  }
+  .holiday-raffle-copy h1 {
+    font-size: 46px;
+  }
+  .holiday-raffle-card {
+    padding: 18px;
+    border-radius: 20px;
+  }
+  .holiday-raffle-card-img {
+    height: 210px;
+  }
+  .holiday-raffle-price b {
+    font-size: 24px;
+  }
+  .hero h2 {
+    font-size: 52px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-lights li {
+    animation: none;
+  }
+}
