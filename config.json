@@ -12,8 +12,9 @@
     "totalNumbers": 100,
     "padDigits": 2,
     "priceARS": 30000,
-    "alias": "MOVILZONE.MP",
-    "holder": "FRANCO EMMANUEL GABRIEL MACENA",
+    "alias": "apple.sorteo26",
+    "holder": "ROCIO DAIANA ZAYA",
+    "cbu": "1430001713050593970011",
     "drawCondition": "Al venderse los 100 números",
     "reservationHours": 4,
     "endpoint": "https://script.google.com/macros/s/AKfycbxlbLab3voNeAdGWEOtvYyMDh93mNEK9VSM8IWFi2xD-vKZtwXFU-U9eGwasd6Kd5hB/exec"
