@@ -404,15 +404,15 @@
       "color": "",
       "state": "usado",
       "battery": null,
-      "price": 760,
+      "price": 765,
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
       "image": "/assets/products/iphone-16-pro.webp",
       "publicNotes": "",
-      "priceARS": 1280600,
-      "installments3": 584555,
-      "installments6": 336862
+      "priceARS": 1289025,
+      "installments3": 588400,
+      "installments6": 339078
     },
     {
       "id": "iphone-16-pro-256gb-usado",
@@ -2918,7 +2918,7 @@
     }
   ],
   "sourceLabel": "Actualizada · 09/12/2026",
-  "checkedAt": "2026-12-10T03:28:08.279Z",
+  "checkedAt": "2026-12-10T16:27:56.209Z",
   "live": false,
   "sourceMode": "scheduled-sheet"
 }
