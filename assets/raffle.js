@@ -18,8 +18,9 @@
     totalNumbers: 100,
     padDigits: 2,
     priceARS: 30000,
-    alias: 'MOVILZONE.MP',
-    holder: 'FRANCO EMMANUEL GABRIEL MACENA',
+    alias: 'apple.sorteo26',
+    holder: 'ROCIO DAIANA ZAYA',
+    cbu: '1430001713050593970011',
     drawCondition: 'Al venderse los 100 números',
     reservationHours: 4,
     endpoint: ''
@@ -102,6 +103,7 @@
     if ($('raffle-draw-label')) $('raffle-draw-label').textContent = raffle.drawCondition;
     if ($('raffle-alias')) $('raffle-alias').textContent = raffle.alias;
     if ($('raffle-holder')) $('raffle-holder').textContent = raffle.holder;
+    if ($('raffle-cbu') && raffle.cbu) $('raffle-cbu').textContent = raffle.cbu;
     if ($('raffle-hours-label')) $('raffle-hours-label').textContent = String(raffle.reservationHours);
     if ($('raffle-count-all')) $('raffle-count-all').textContent = String(raffle.totalNumbers);
   }
