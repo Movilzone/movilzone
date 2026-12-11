@@ -16,7 +16,7 @@
     "holder": "ROCIO DAIANA ZAYA",
     "cbu": "1430001713050593970011",
     "drawCondition": "Al venderse los 100 números",
-    "reservationHours": 4,
+    "reservationMinutes": 30,
     "maxPerReservation": 5,
     "endpoint": "https://script.google.com/macros/s/AKfycbxlbLab3voNeAdGWEOtvYyMDh93mNEK9VSM8IWFi2xD-vKZtwXFU-U9eGwasd6Kd5hB/exec"
   }
