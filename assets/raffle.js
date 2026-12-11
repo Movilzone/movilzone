@@ -22,7 +22,7 @@
     holder: 'ROCIO DAIANA ZAYA',
     cbu: '1430001713050593970011',
     drawCondition: 'Al venderse los 100 números',
-    reservationHours: 4,
+    reservationMinutes: 30,
     maxPerReservation: 5,
     endpoint: ''
   };
@@ -82,7 +82,8 @@
     try {
       const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
       const saved = raw ? JSON.parse(raw) : {};
-      const expiresAt = Date.now() + raffle.reservationHours * 3600 * 1000;
+      const ttlMinutes = Number(raffle.reservationMinutes) || (Number(raffle.reservationHours) || 0.5) * 60;
+      const expiresAt = Date.now() + ttlMinutes * 60 * 1000;
       for (const num of nums) {
         saved[num] = { status: 'reserved', expiresAt };
       }
@@ -105,7 +106,12 @@
     if ($('raffle-alias')) $('raffle-alias').textContent = raffle.alias;
     if ($('raffle-holder')) $('raffle-holder').textContent = raffle.holder;
     if ($('raffle-cbu') && raffle.cbu) $('raffle-cbu').textContent = raffle.cbu;
-    if ($('raffle-hours-label')) $('raffle-hours-label').textContent = String(raffle.reservationHours);
+    if ($('raffle-duration-label')) {
+      const mins = Number(raffle.reservationMinutes) || 30;
+      $('raffle-duration-label').textContent = mins >= 60 && mins % 60 === 0
+        ? `${mins / 60} ${mins === 60 ? 'hora' : 'horas'}`
+        : `${mins} minutos`;
+    }
     if ($('raffle-count-all')) $('raffle-count-all').textContent = String(raffle.totalNumbers);
   }
 
@@ -432,9 +438,13 @@
 
         const waUrl = buildWhatsappUrl(nums, name, phone, ig);
         const total = pesos(nums.length * raffle.priceARS);
+        const mins = Number(raffle.reservationMinutes) || 30;
+        const durationText = mins >= 60 && mins % 60 === 0
+          ? `${mins / 60} ${mins === 60 ? 'hora' : 'horas'}`
+          : `${mins} minutos`;
         $('raffle-confirmation-text').textContent =
           `Reservaste ${nums.map(n => '#' + n).join(', ')} (${total}). ` +
-          `Transferí al alias ${raffle.alias} y enviá el comprobante por WhatsApp para confirmar tu lugar.`;
+          `Tenés ${durationText} para transferir al alias ${raffle.alias} y enviar el comprobante por WhatsApp.`;
         $('raffle-whatsapp-link').href = waUrl;
         $('raffle-confirmation').hidden = false;
 
