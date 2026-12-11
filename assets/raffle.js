@@ -23,6 +23,7 @@
     cbu: '1430001713050593970011',
     drawCondition: 'Al venderse los 100 números',
     reservationHours: 4,
+    maxPerReservation: 5,
     endpoint: ''
   };
 
@@ -277,8 +278,15 @@
       if (!btn || btn.disabled) return;
       const num = btn.dataset.raffleNum;
       if (numberStates.get(num) !== 'available') return;
-      if (selectedNumbers.has(num)) selectedNumbers.delete(num);
-      else selectedNumbers.add(num);
+      if (selectedNumbers.has(num)) {
+        selectedNumbers.delete(num);
+      } else {
+        if (selectedNumbers.size >= raffle.maxPerReservation) {
+          showFormError(`Podés elegir hasta ${raffle.maxPerReservation} números por reserva. Si querés más, escribinos por WhatsApp.`);
+          return;
+        }
+        selectedNumbers.add(num);
+      }
       showFormError('');
       renderAll();
     });
@@ -312,6 +320,10 @@
     });
 
     $('raffle-random')?.addEventListener('click', () => {
+      if (selectedNumbers.size >= raffle.maxPerReservation) {
+        showFormError(`Podés elegir hasta ${raffle.maxPerReservation} números por reserva. Si querés más, escribinos por WhatsApp.`);
+        return;
+      }
       const candidates = [];
       for (const [num, status] of numberStates.entries()) {
         if (status === 'available' && !selectedNumbers.has(num)) candidates.push(num);
@@ -346,6 +358,10 @@
       const nums = Array.from(selectedNumbers).sort();
       if (!nums.length) {
         showFormError('Elegí al menos un número disponible en la grilla.');
+        return;
+      }
+      if (nums.length > raffle.maxPerReservation) {
+        showFormError(`Máximo ${raffle.maxPerReservation} números por reserva.`);
         return;
       }
 
@@ -400,7 +416,11 @@
               showFormError(`Los números ${data.taken.map(n => '#' + n).join(', ')} acaban de ser reservados por otro participante. Elegí otros disponibles.`);
               return;
             }
-            throw new Error(data?.message || 'No se pudo completar la reserva');
+            if (data?.message) {
+              showFormError(data.message);
+              return;
+            }
+            throw new Error('No se pudo completar la reserva');
           }
         }
 
