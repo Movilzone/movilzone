@@ -80,3 +80,12 @@ test('colores celeste, carbón y violeta no se incorporan al modelo',()=>{
  assert.deepEqual(p.map(p=>[p.model,p.color,p.price]),[
  ['Redmi Note 17','Light Blue',320],['Samsung Galaxy A37 5G','Charcoal',455],['Samsung Galaxy S26 Ultra','White / Blue / Violet',1215],['iPhone 17','Mist Blue',1010]]);
 });
+
+
+test('Ultramarine es un color del iPhone 16 y conserva modelo, foto y precio',()=>{
+ const csv=[head,...rows,'IPHONE 16 ULTRAMARINE,128GB,840,1419600,647993,373419,SELLADO,DISPONIBLE'].join('\n');
+ const p=liveCatalog(csv,baseline,{'iPhone 16':'/assets/products/iphone-16.webp'}).products.at(-1);
+ assert.equal(p.model,'iPhone 16');assert.equal(p.color,'Ultramarine');assert.equal(p.capacity,'128 GB');
+ assert.equal(p.image,'/assets/products/iphone-16.webp');assert.equal(p.price,840);assert.equal(p.priceARS,1419600);
+ assert.equal(p.installments3,647993);assert.equal(p.installments6,373419);
+});
