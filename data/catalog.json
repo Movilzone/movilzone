@@ -206,15 +206,15 @@
       "color": "",
       "state": "usado",
       "battery": null,
-      "price": 485,
+      "price": 495,
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
       "image": "/assets/products/iphone-14-pro.webp",
       "publicNotes": "",
-      "priceARS": 814800,
-      "installments3": 371938,
-      "installments6": 214337
+      "priceARS": 831600,
+      "installments3": 379607,
+      "installments6": 218756
     },
     {
       "id": "iphone-14-pro-256gb-usado",
@@ -2918,7 +2918,7 @@
     }
   ],
   "sourceLabel": "Actualizada · 09/12/2026",
-  "checkedAt": "2026-12-10T20:26:25.660Z",
+  "checkedAt": "2026-12-11T06:02:54.393Z",
   "live": false,
   "sourceMode": "scheduled-sheet"
 }
