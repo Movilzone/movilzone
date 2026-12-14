@@ -19,6 +19,24 @@
       "installments6": 80018
     },
     {
+      "id": "iphone-12-256gb-usado",
+      "brand": "Apple",
+      "model": "iPhone 12",
+      "capacity": "256 GB",
+      "color": "",
+      "state": "usado",
+      "battery": null,
+      "price": 260,
+      "currency": "USD",
+      "availability": "consultar",
+      "offer": false,
+      "image": "",
+      "publicNotes": "",
+      "priceARS": 439400,
+      "installments3": 200569,
+      "installments6": 115582
+    },
+    {
       "id": "iphone-13-128gb-usado",
       "brand": "Apple",
       "model": "iPhone 13",
@@ -595,11 +613,11 @@
       "installments6": 451215
     },
     {
-      "id": "iphone-17-256gb-black-mist-blue-white-lavender-nuevo",
+      "id": "iphone-17-256gb-lavender-nuevo",
       "brand": "Apple",
       "model": "iPhone 17",
       "capacity": "256 GB",
-      "color": "Black / Mist Blue / White / Lavender",
+      "color": "Lavender",
       "state": "nuevo",
       "battery": null,
       "price": 1020,
@@ -2773,8 +2791,8 @@
       "installments6": 377865
     }
   ],
-  "sourceLabel": "Actualizada · 12/12/2026",
-  "checkedAt": "2026-12-14T03:55:57.166Z",
+  "sourceLabel": "Actualizada · 14/12/2026",
+  "checkedAt": "2026-12-14T16:34:36.334Z",
   "live": false,
   "sourceMode": "scheduled-sheet"
 }
