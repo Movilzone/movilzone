@@ -6,7 +6,7 @@ function amount(v){let s=String(v||'').replace(/US\$|U\$|\$|\s/g,'').replace(/,/
 export function liveCatalog(csv,baseline,modelImages={}){
  const rows=matrix(csv),header=rows.findIndex(r=>r.slice(0,8).join('|')==='MODELO|DETALLE|USD|PESOS|3 CUOTAS|6 CUOTAS|CATEGORÍA|DISPONIBILIDAD');if(header<0)throw Error('layout');
  const categories={USADO:'Apple',ACTIVADO:'Apple',SELLADO:'Apple',SAMSUNG:'Samsung',MOTOROLA:'Motorola',XIAOMI:'Xiaomi',POCO:'Xiaomi',MACBOOK:'Apple',IPAD:'Apple',AIRPODS:'Apple'};
- const known=[...new Set(baseline.products.map(p=>p.model))].sort((a,b)=>b.length-a.length);
+ const known=[...new Set([...Object.keys(modelImages),...baseline.products.map(p=>p.model)])].sort((a,b)=>b.length-a.length);
  const products=[],ids=new Set();
  for(const r of rows.slice(header+1)){
   const [name,detail,usd,ars,q3,q6,category]=r;if(!categories[category]||!name||String(name).startsWith('REDMI PAD'))continue;

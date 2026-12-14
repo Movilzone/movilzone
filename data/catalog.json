@@ -2196,7 +2196,7 @@
     {
       "id": "redmi-15c-4-128gb-nuevo",
       "brand": "Xiaomi",
-      "model": "Redmi 15c",
+      "model": "Redmi 15C",
       "capacity": "128 GB",
       "color": "",
       "state": "nuevo",
@@ -2205,7 +2205,7 @@
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
-      "image": "",
+      "image": "/assets/products/redmi-15c.webp",
       "publicNotes": "",
       "priceARS": 376200,
       "installments3": 171709,
@@ -2215,7 +2215,7 @@
     {
       "id": "redmi-15c-4-256gb-nuevo",
       "brand": "Xiaomi",
-      "model": "Redmi 15c",
+      "model": "Redmi 15C",
       "capacity": "256 GB",
       "color": "",
       "state": "nuevo",
@@ -2224,7 +2224,7 @@
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
-      "image": "",
+      "image": "/assets/products/redmi-15c.webp",
       "publicNotes": "",
       "priceARS": 376200,
       "installments3": 171709,
@@ -2781,7 +2781,7 @@
     }
   ],
   "sourceLabel": "Actualizada · 14/12/2026",
-  "checkedAt": "2026-12-14T20:32:39.619Z",
+  "checkedAt": "2026-12-14T20:35:45.722Z",
   "live": false,
   "sourceMode": "scheduled-sheet"
 }

@@ -89,3 +89,12 @@ test('Ultramarine es un color del iPhone 16 y conserva modelo, foto y precio',()
  assert.equal(p.image,'/assets/products/iphone-16.webp');assert.equal(p.price,840);assert.equal(p.priceARS,1419600);
  assert.equal(p.installments3,647993);assert.equal(p.installments6,373419);
 });
+
+
+test('un modelo que reingresa conserva el nombre y la foto del mapa verificado',()=>{
+ const csv=[head,...rows,'REDMI 15C,4/128GB,220,371800,169712,97800,XIAOMI,DISPONIBLE'].join('\n');
+ const stale={...baseline,products:[...baseline.products,{model:'Redmi 15c',id:'redmi-15c-4-128gb-nuevo',capacity:'128 GB',ram:'4 GB',color:'',state:'nuevo',image:''}]};
+ const p=liveCatalog(csv,stale,{'Redmi 15C':'/assets/products/redmi-15c.webp'}).products.at(-1);
+ assert.equal(p.model,'Redmi 15C');assert.equal(p.image,'/assets/products/redmi-15c.webp');
+ assert.equal(p.ram,'4 GB');assert.equal(p.capacity,'128 GB');assert.equal(p.price,220);
+});
