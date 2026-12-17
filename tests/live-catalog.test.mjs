@@ -98,3 +98,12 @@ test('un modelo que reingresa conserva el nombre y la foto del mapa verificado',
  assert.equal(p.model,'Redmi 15C');assert.equal(p.image,'/assets/products/redmi-15c.webp');
  assert.equal(p.ram,'4 GB');assert.equal(p.capacity,'128 GB');assert.equal(p.price,220);
 });
+
+
+test('verde se reconoce como color del POCO sin alterar sus importes',()=>{
+ const csv=[head,...rows,'POCO X8 PRO 5G VERDE,8/256GB,525,887250,405000,233000,XIAOMI,DISPONIBLE'].join('\n');
+ const p=liveCatalog(csv,baseline).products.at(-1);
+ assert.equal(p.model,'POCO X8 Pro 5G');assert.equal(p.color,'Green');
+ assert.equal(p.ram,'8 GB');assert.equal(p.capacity,'256 GB');assert.equal(p.price,525);
+ assert.equal(p.priceARS,887250);assert.equal(p.installments3,405000);assert.equal(p.installments6,233000);
+});
