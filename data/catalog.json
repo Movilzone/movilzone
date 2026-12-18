@@ -242,15 +242,15 @@
       "color": "",
       "state": "usado",
       "battery": null,
-      "price": 500,
+      "price": 520,
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
       "image": "/assets/products/iphone-14-pro.webp",
       "publicNotes": "",
-      "priceARS": 850000,
-      "installments3": 387979,
-      "installments6": 223581
+      "priceARS": 884000,
+      "installments3": 403498,
+      "installments6": 232524
     },
     {
       "id": "iphone-14-pro-256gb-usado",
@@ -296,15 +296,15 @@
       "color": "",
       "state": "usado",
       "battery": null,
-      "price": 480,
+      "price": 500,
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
       "image": "/assets/products/iphone-15.webp",
       "publicNotes": "",
-      "priceARS": 816000,
-      "installments3": 372460,
-      "installments6": 214638
+      "priceARS": 850000,
+      "installments3": 387979,
+      "installments6": 223581
     },
     {
       "id": "iphone-15-256gb-usado",
@@ -343,24 +343,6 @@
       "installments6": 245939
     },
     {
-      "id": "iphone-15-pro-128gb-usado",
-      "brand": "Apple",
-      "model": "iPhone 15 Pro",
-      "capacity": "128 GB",
-      "color": "",
-      "state": "usado",
-      "battery": null,
-      "price": 600,
-      "currency": "USD",
-      "availability": "consultar",
-      "offer": false,
-      "image": "/assets/products/iphone-15-pro.webp",
-      "publicNotes": "",
-      "priceARS": 1020000,
-      "installments3": 465575,
-      "installments6": 268297
-    },
-    {
       "id": "iphone-15-pro-256gb-usado",
       "brand": "Apple",
       "model": "iPhone 15 Pro",
@@ -386,15 +368,15 @@
       "color": "",
       "state": "usado",
       "battery": null,
-      "price": 740,
+      "price": 750,
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
       "image": "/assets/products/iphone-15-pro-max.webp",
       "publicNotes": "",
-      "priceARS": 1258000,
-      "installments3": 574209,
-      "installments6": 330900
+      "priceARS": 1275000,
+      "installments3": 581968,
+      "installments6": 335371
     },
     {
       "id": "iphone-16-128gb-usado",
@@ -440,15 +422,15 @@
       "color": "",
       "state": "usado",
       "battery": null,
-      "price": 780,
+      "price": 790,
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
       "image": "/assets/products/iphone-16-pro.webp",
       "publicNotes": "",
-      "priceARS": 1326000,
-      "installments3": 605247,
-      "installments6": 348786
+      "priceARS": 1343000,
+      "installments3": 613006,
+      "installments6": 353258
     },
     {
       "id": "iphone-16-pro-256gb-usado",
@@ -2946,8 +2928,8 @@
       "installments6": 380088
     }
   ],
-  "sourceLabel": "Actualizada · 17/12/2026",
-  "checkedAt": "2026-12-18T17:48:40.220Z",
+  "sourceLabel": "Actualizada · 18/12/2026",
+  "checkedAt": "2026-12-18T20:30:36.509Z",
   "live": false,
   "sourceMode": "scheduled-sheet"
 }
