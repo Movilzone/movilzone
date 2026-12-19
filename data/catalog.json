@@ -559,42 +559,6 @@
       "installments6": 550009
     },
     {
-      "id": "iphone-15-128gb-activado",
-      "brand": "Apple",
-      "model": "iPhone 15",
-      "capacity": "128 GB",
-      "color": "",
-      "state": "activado",
-      "battery": null,
-      "price": 730,
-      "currency": "USD",
-      "availability": "consultar",
-      "offer": false,
-      "image": "/assets/products/iphone-15.webp",
-      "publicNotes": "Equipo activado. Consultá condición y garantía.",
-      "priceARS": 1241000,
-      "installments3": 566449,
-      "installments6": 326428
-    },
-    {
-      "id": "iphone-16-128gb-black-activado",
-      "brand": "Apple",
-      "model": "iPhone 16",
-      "capacity": "128 GB",
-      "color": "Black",
-      "state": "activado",
-      "battery": null,
-      "price": 840,
-      "currency": "USD",
-      "availability": "consultar",
-      "offer": false,
-      "image": "/assets/products/iphone-16.webp",
-      "publicNotes": "Equipo activado. Consultá condición y garantía.",
-      "priceARS": 1428000,
-      "installments3": 651804,
-      "installments6": 375616
-    },
-    {
       "id": "iphone-15-128gb-blue-nuevo",
       "brand": "Apple",
       "model": "iPhone 15",
@@ -3001,7 +2965,7 @@
     }
   ],
   "sourceLabel": "Actualizada · 19/12/2026",
-  "checkedAt": "2026-12-19T16:26:07.514Z",
+  "checkedAt": "2026-12-19T17:14:13.590Z",
   "live": false,
   "sourceMode": "scheduled-sheet"
 }
