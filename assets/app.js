@@ -13,7 +13,8 @@
   const filterNames = {
     watch: 'un Apple Watch', macbook: 'una MacBook', ipad: 'un iPad', airpods: 'AirPods', android: 'un Android',
     iphone: 'un iPhone', all: 'un equipo', apple: 'un iPhone nuevo', used: 'un iPhone usado',
-    asis: 'un iPhone ASIS o activado', samsung: 'un Samsung', motorola: 'un Motorola', xiaomi: 'un Xiaomi'
+    asis: 'un iPhone ASIS o activado', samsung: 'un Samsung', motorola: 'un Motorola', xiaomi: 'un Xiaomi',
+    accessories: 'un accesorio o consola'
   };
   const stateLabel = { nuevo: 'Nuevo', usado: 'Usado', asis: 'ASIS', activado: 'Activado' };
 
@@ -91,7 +92,8 @@
        filter === 'ipad' ? p.model.startsWith('iPad') :
        filter === 'watch' ? p.model.startsWith('Apple Watch') :
        filter === 'airpods' ? p.model.startsWith('AirPods') :
-       filter === 'android' ? p.brand !== 'Apple' :
+       filter === 'accessories' ? /^(Apple Pencil|Magic |AirTag|Cable |Cargador |PS5)/i.test(p.model) :
+       filter === 'android' ? ['Samsung', 'Motorola', 'Xiaomi'].includes(p.brand) :
        filter === 'iphone' ? p.model.startsWith('iPhone') :
        p.brand === brandFilters[filter] && (filter !== 'apple' || (p.state === 'nuevo' && p.model.startsWith('iPhone'))))
     ) && query.split(/\s+/).filter(Boolean).every(term => searchText([p.brand, p.model, p.capacity, p.ram, p.color].join(' ')).includes(searchText(term))));

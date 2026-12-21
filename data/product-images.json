@@ -19,8 +19,12 @@
     "sage": "/assets/products/colors/iphone-17-sage.webp",
     "white": "/assets/products/colors/iphone-17-white.webp",
     "blue": "/assets/products/colors/iphone-17-blue.webp",
+    "mist blue": "/assets/products/colors/iphone-17-blue.webp",
     "lavender": "/assets/products/iphone-17.webp",
     "black": "/assets/products/colors/iphone-17-black.webp"
+  },
+  "iPhone 17E": {
+    "white": "/assets/products/iphone-17e.webp"
   },
   "Samsung Galaxy A27 5G": {
     "black": "/assets/products/colors/samsung-galaxy-a27-5g-black.webp",
@@ -86,6 +90,12 @@
     "charcoal": "/assets/products/colors/samsung-galaxy-a37-5g-awesome-charcoal.webp",
     "white": "/assets/products/colors/samsung-galaxy-a37-5g-white.webp"
   },
+  "Samsung Galaxy A37": {
+    "awesome charcoal": "/assets/products/colors/samsung-galaxy-a37-5g-awesome-charcoal.webp",
+    "grey": "/assets/products/colors/samsung-galaxy-a37-5g-grey.webp",
+    "charcoal": "/assets/products/colors/samsung-galaxy-a37-5g-awesome-charcoal.webp",
+    "white": "/assets/products/colors/samsung-galaxy-a37-5g-white.webp"
+  },
   "Samsung Galaxy S25 Ultra": {
     "black": "/assets/products/colors/samsung-galaxy-s25-ultra-black.webp",
     "silver blue": "/assets/products/colors/samsung-galaxy-s25-ultra-silver-blue.webp",
@@ -146,7 +156,11 @@
   },
   "POCO X8 Pro 5G": {
     "black": "/assets/products/colors/poco-x8-pro-black.webp",
-    "white": "/assets/products/colors/poco-x8-pro-white.webp"
+    "white": "/assets/products/colors/poco-x8-pro-white.webp",
+    "green": "/assets/products/colors/poco-x8-pro-green.webp"
+  },
+  "POCO X8 Pro 5G Slim": {
+    "black": "/assets/products/colors/poco-x8-pro-black.webp"
   },
   "POCO X8 Pro": {
     "white": "/assets/products/colors/poco-x8-pro-white.webp"
@@ -160,5 +174,20 @@
     "cherry": "/assets/products/colors/motorola-moto-g86-power-cherry.webp",
     "spellbound": "/assets/products/colors/motorola-moto-g86-power-spellbound.webp",
     "gold cypress": "/assets/products/colors/motorola-moto-g86-power-gold-cypress.webp"
+  },
+  "Redmi Note 15 Pro 5G Slim": {
+    "black": "/assets/products/colors/redmi-note-15-pro-5g-black.webp"
+  },
+  "Redmi Note 17 Pro Max 5G NFC": {
+    "white": "/assets/products/colors/redmi-note-17-pro-max-white.webp"
+  },
+  "Apple Watch Series 9": {
+    "midnight": "/assets/products/apple-watch-series-9.webp"
+  },
+  "Apple Watch Series 11": {
+    "jet black": "/assets/products/apple-watch-series-11.webp"
+  },
+  "Apple Watch Ultra 4": {
+    "black titanium": "/assets/products/apple-watch-ultra-4.webp"
   }
 }

@@ -7,27 +7,30 @@ export function liveCatalog(csv,baseline,modelImages={}){
  const rows=matrix(csv),header=rows.findIndex(r=>r.slice(0,8).join('|')==='MODELO|DETALLE|USD|PESOS|3 CUOTAS|6 CUOTAS|CATEGORÍA|DISPONIBILIDAD');if(header<0)throw Error('layout');
  const categories={USADO:'Apple',ACTIVADO:'Apple',SELLADO:'Apple',SAMSUNG:'Samsung',MOTOROLA:'Motorola',XIAOMI:'Xiaomi',POCO:'Xiaomi',MACBOOK:'Apple',IPAD:'Apple',AIRPODS:'Apple'};
  const known=[...new Set([...Object.keys(modelImages),...baseline.products.map(p=>p.model)])].sort((a,b)=>b.length-a.length);
- const products=[],ids=new Set();
+ const products=[],ids=new Set();let section='';
  for(const r of rows.slice(header+1)){
-  const [name,detail,usd,ars,q3,q6,category]=r;if(!categories[category]||!name||String(name).startsWith('REDMI PAD'))continue;
+  const [name,detail,usd,ars,q3,q6,category]=r;
+  if(!categories[category]){if(name&&!usd)section=String(name).trim().toUpperCase();continue;}
+  if(!name)continue;
   const price=amount(usd);if(!price)continue;
-  const parts=name.split(' · '),raw=colorNames(parts[0]).replace(/\s*\.\s*AS\s*IS\s*$/i,'').replace(/\s+TODOS LOS COLORES\s*$/i,'').trim();const colorMatch=raw.match(/\s(MIST BLUE|TITANIUM|JET BLACK|LIGHT GOLD|BRONZE|OTROS COLORES|SKY BLUE|LIGHT BLUE|AWESOME CHARCOAL|CHARCOAL|GOLD CYPRESS|BLACK|WHITE|BLUE|SILVER|SAGE|LAVENDER|ORANGE|GLACIER|BURGUNDY|GREY|GRAY|PINK|GREEN|PURPLE|GOLD|CITRUS|INDIGO|BLUSH|MIDNIGHT|SPACE|STARLIGHT|NAVY|VIOLET|CHERRY|SPELLBOUND|ULTRAMARINE|TEAL)\b/i);
+  const parts=name.split(' · '),raw=colorNames(parts[0]).replace(/\s*[.·]\s*AS\s*IS\s*$/i,'').replace(/\s+TODOS LOS COLORES\s*$/i,'').trim();const colorMatch=raw.match(/\s(MIST BLUE|TITANIUM|JET BLACK|LIGHT GOLD|BRONZE|OTROS COLORES|SKY BLUE|LIGHT BLUE|AWESOME CHARCOAL|CHARCOAL|GOLD CYPRESS|BLACK|WHITE|BLUE|SILVER|SAGE|LAVENDER|ORANGE|GLACIER|BURGUNDY|GREY|GRAY|PINK|GREEN|PURPLE|GOLD|CITRUS|INDIGO|BLUSH|MIDNIGHT|SPACE|STARLIGHT|NAVY|VIOLET|CHERRY|SPELLBOUND|ULTRAMARINE|TEAL)\b/i);
   const modelText=(colorMatch?raw.slice(0,colorMatch.index):raw).trim();
   let model=known.find(m=>norm(m)===norm(modelText))||modelText.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase()).replace(/^Iphone/,'iPhone').replace(/^Ipad/,'iPad').replace(/^Macbook/,'MacBook').replace(/^Airpods/,'AirPods').replace(/Poco/g,'POCO').replace(/\b5g\b/g,'5G').replace(/17t\b/g,'17T');
-  model=model.replace(/\bSe\b/g,'SE').replace(/\b(\d+)e\b/g,'$1E');
+  model=model.replace(/\bSe\b/g,'SE').replace(/\b(\d+)e\b/g,'$1E').replace(/\bAirtag\b/g,'AirTag').replace(/\bPs5\b/g,'PS5').replace(/\b14c\b/g,'14C').replace(/\bNfc\b/g,'NFC').replace(/\bRapida\b/g,'Rápida');
   model=model.replace(/\b5g\b/gi,'5G').replace(/17t\b/gi,'17T');
   const color=colorMatch?raw.slice(colorMatch.index).trim().toLowerCase().replace(/\b\w/g,c=>c.toUpperCase()):'';
 
-  let capacity=String(detail||''),ram;const memory=capacity.match(/^(\d+)\/(\d+)(GB|TB)$/i);if(memory){ram=memory[1]+' GB';capacity=memory[2]+' '+memory[3].toUpperCase();}else capacity=capacity.replace(/(\d+)GB/gi,'$1 GB');
+  let capacity=String(detail||''),ram;const memory=capacity.match(/^(\d+)(?:\s*GB)?\/(\d+)(GB|TB)$/i);if(memory){ram=memory[1]+' GB';capacity=memory[2]+' '+memory[3].toUpperCase();}else capacity=capacity.replace(/(\d+)GB/gi,'$1 GB');
   if(model.startsWith('AirPods')){if(detail)model+=' '+String(detail).toLowerCase();capacity='';}
   const state=/AS\s*IS/i.test(name)?'asis':category==='USADO'?'usado':category==='ACTIVADO'?'activado':'nuevo';
   const old=baseline.products.find(p=>!p.offer&&norm(p.model)===norm(model)&&norm(p.capacity)===norm(capacity)&&norm(p.color)===norm(color)&&norm(p.ram)===norm(ram)&&p.state===state);
   const id=old?.id||slug(`${model}-${detail}-${color}-${state}`);if(ids.has(id))throw Error('duplicate '+id+' '+name);ids.add(id);
   const notes=[];if(parts.slice(1).some(x=>/FALLA/i.test(x)))notes.push('Falla informada: no funciona la cámara 0,5x.');if(state==='activado')notes.push('Equipo activado. Consultá condición y garantía.');if(state==='asis')notes.push('Condición AS IS. Consultá detalles del equipo antes de comprar.');
-  const photo=modelImages[model]||old?.image||baseline.products.find(p=>norm(p.model)===norm(model))?.image||'';
+  const photo=modelImages[model]||Object.entries(modelImages).find(([k])=>norm(k)===norm(model))?.[1]||old?.image||baseline.products.find(p=>norm(p.model)===norm(model))?.image||'';
   // SELLADO, ACTIVADO and USADO describe condition, not the manufacturer.
   const androidBrand=/^Samsung\b/i.test(model)?'Samsung':/^Motorola\b/i.test(model)?'Motorola':/^(Xiaomi|Redmi|POCO)\b/i.test(model)?'Xiaomi':null;
-  const p={id,brand:androidBrand||categories[category],model,capacity,color,state,battery:old?.battery??null,price,currency:'USD',availability:'consultar',offer:false,image:photo,publicNotes:notes.join(' '),priceARS:amount(ars),installments3:amount(q3),installments6:amount(q6)};if(ram)p.ram=ram;products.push(p);
+  const derivedBrand=androidBrand||(/^PS5\b/i.test(model)?'PlayStation':section.includes('SAMSUNG')?'Samsung':section.includes('MOTOROLA')?'Motorola':section.includes('XIAOMI')||section.includes('POCO')?'Xiaomi':null);
+  const p={id,brand:derivedBrand||categories[category],model,capacity,color,state,battery:old?.battery??null,price,currency:'USD',availability:'consultar',offer:false,image:photo,publicNotes:notes.join(' '),priceARS:amount(ars),installments3:amount(q3),installments6:amount(q6)};if(ram)p.ram=ram;products.push(p);
  }
  if(products.length<5)throw Error('empty');
  const offerRows=rows.slice(0,header).filter(r=>/OFERTA\s*·?\s*U\$[\d.,]+/.test(r[6]||''));
