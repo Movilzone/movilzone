@@ -350,15 +350,15 @@
       "color": "",
       "state": "usado",
       "battery": null,
-      "price": 580,
+      "price": 620,
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
       "image": "/assets/products/iphone-15-pro.webp",
       "publicNotes": "",
-      "priceARS": 994700,
-      "installments3": 454003,
-      "installments6": 261629
+      "priceARS": 1063300,
+      "installments3": 485314,
+      "installments6": 279672
     },
     {
       "id": "iphone-15-pro-256gb-usado",
@@ -3128,7 +3128,7 @@
     }
   ],
   "sourceLabel": "Actualizada · 23/12/2026",
-  "checkedAt": "2026-12-24T00:38:50.702Z",
+  "checkedAt": "2026-12-24T12:26:30.521Z",
   "live": false,
   "sourceMode": "scheduled-sheet"
 }
