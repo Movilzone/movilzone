@@ -613,11 +613,11 @@
       "installments6": 363123
     },
     {
-      "id": "iphone-16-128gb-teal-ultramarine-pink-nuevo",
+      "id": "iphone-16-128gb-teal-pink-nuevo",
       "brand": "Apple",
       "model": "iPhone 16",
       "capacity": "128 GB",
-      "color": "Teal / Ultramarine / Pink",
+      "color": "Teal / Pink",
       "state": "nuevo",
       "battery": null,
       "price": 890,
@@ -649,29 +649,29 @@
       "installments6": 383422
     },
     {
-      "id": "iphone-17-256gb-sage-nuevo",
+      "id": "iphone-17-256gb-sage-mist-blue-lavender-nuevo",
       "brand": "Apple",
       "model": "iPhone 17",
       "capacity": "256 GB",
-      "color": "Sage",
+      "color": "Sage / Mist Blue / Lavender",
       "state": "nuevo",
       "battery": null,
-      "price": 1035,
+      "price": 1040,
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
       "image": "/assets/products/iphone-17.webp",
       "publicNotes": "",
-      "priceARS": 1775025,
-      "installments3": 810161,
-      "installments6": 466872
+      "priceARS": 1783600,
+      "installments3": 814075,
+      "installments6": 469128
     },
     {
-      "id": "iphone-17-256gb-black-mist-blue-white-lavender-nuevo",
+      "id": "iphone-17-256gb-black-white-nuevo",
       "brand": "Apple",
       "model": "iPhone 17",
       "capacity": "256 GB",
-      "color": "Black / Mist Blue / White / Lavender",
+      "color": "Black / White",
       "state": "nuevo",
       "battery": null,
       "price": 1050,
@@ -721,11 +721,11 @@
       "installments6": 694670
     },
     {
-      "id": "iphone-18-pro-256gb-glacier-burgundy-nuevo",
+      "id": "iphone-18-pro-256gb-glacier-burgundy-silver-nuevo",
       "brand": "Apple",
       "model": "iPhone 18 Pro",
       "capacity": "256 GB",
-      "color": "Glacier / Burgundy",
+      "color": "Glacier / Burgundy / Silver",
       "state": "nuevo",
       "battery": null,
       "price": 1440,
@@ -739,40 +739,22 @@
       "installments6": 649562
     },
     {
-      "id": "iphone-18-pro-256gb-black-nuevo",
-      "brand": "Apple",
-      "model": "iPhone 18 Pro",
-      "capacity": "256 GB",
-      "color": "Black",
-      "state": "nuevo",
-      "battery": null,
-      "price": 1460,
-      "currency": "USD",
-      "availability": "consultar",
-      "offer": false,
-      "image": "/assets/products/iphone-18-pro.webp",
-      "publicNotes": "",
-      "priceARS": 2503900,
-      "installments3": 1142836,
-      "installments6": 658583
-    },
-    {
-      "id": "iphone-18-pro-512gb-glacier-black-nuevo",
+      "id": "iphone-18-pro-512gb-black-nuevo",
       "brand": "Apple",
       "model": "iPhone 18 Pro",
       "capacity": "512 GB",
-      "color": "Glacier / Black",
+      "color": "Black",
       "state": "nuevo",
       "battery": null,
-      "price": 1650,
+      "price": 1685,
       "currency": "USD",
       "availability": "consultar",
       "offer": false,
       "image": "/assets/products/iphone-18-pro.webp",
       "publicNotes": "",
-      "priceARS": 2829750,
-      "installments3": 1291561,
-      "installments6": 744289
+      "priceARS": 2889775,
+      "installments3": 1318958,
+      "installments6": 760077
     },
     {
       "id": "iphone-18-pro-512gb-silver-burgundy-nuevo",
@@ -3127,8 +3109,8 @@
       "installments6": 22554
     }
   ],
-  "sourceLabel": "Actualizada · 23/12/2026",
-  "checkedAt": "2026-12-24T12:26:30.521Z",
+  "sourceLabel": "Actualizada · 24/12/2026",
+  "checkedAt": "2026-12-24T16:28:25.910Z",
   "live": false,
   "sourceMode": "scheduled-sheet"
 }
