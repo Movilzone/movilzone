@@ -35,7 +35,7 @@
       "priceARS": null,
       "installments3": null,
       "installments6": null,
-      "regularPrice": 760
+      "regularPrice": 780
     },
     {
       "id": "iphone-16-128gb-usado-unidades-seleccionadas",
@@ -2443,7 +2443,7 @@
     }
   ],
   "sourceLabel": "Actualizada · 29/12/2026",
-  "checkedAt": "2026-12-30T01:27:29.872Z",
+  "checkedAt": "2026-12-30T16:30:02.148Z",
   "live": false,
   "sourceMode": "scheduled-sheet"
 }
