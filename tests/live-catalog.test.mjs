@@ -107,3 +107,12 @@ test('verde se reconoce como color del POCO sin alterar sus importes',()=>{
  assert.equal(p.ram,'8 GB');assert.equal(p.capacity,'256 GB');assert.equal(p.price,525);
  assert.equal(p.priceARS,887250);assert.equal(p.installments3,405000);assert.equal(p.installments6,233000);
 });
+
+
+test('Oukitel sellado conserva su marca y precios al ingresar desde Hoja 3',()=>{
+ const csv=[head,...rows,'OUKITEL,,,,,,,','OUKITEL C17,4/128GB,190,327750,149587,86203,SELLADO,DISPONIBLE'].join('\n');
+ const p=liveCatalog(csv,baseline).products.at(-1);
+ assert.equal(p.brand,'Oukitel');assert.equal(p.model,'Oukitel C17');assert.equal(p.state,'nuevo');
+ assert.equal(p.price,190);assert.equal(p.priceARS,327750);assert.equal(p.installments3,149587);assert.equal(p.installments6,86203);
+ assert.equal(p.ram,'4 GB');assert.equal(p.capacity,'128 GB');assert.equal(p.image,'');
+});

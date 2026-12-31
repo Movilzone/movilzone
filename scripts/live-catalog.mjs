@@ -28,7 +28,7 @@ export function liveCatalog(csv,baseline,modelImages={}){
   const notes=[];if(parts.slice(1).some(x=>/FALLA/i.test(x)))notes.push('Falla informada: no funciona la cámara 0,5x.');if(state==='activado')notes.push('Equipo activado. Consultá condición y garantía.');if(state==='asis')notes.push('Condición AS IS. Consultá detalles del equipo antes de comprar.');
   const photo=modelImages[model]||Object.entries(modelImages).find(([k])=>norm(k)===norm(model))?.[1]||old?.image||baseline.products.find(p=>norm(p.model)===norm(model))?.image||'';
   // SELLADO, ACTIVADO and USADO describe condition, not the manufacturer.
-  const androidBrand=/^Samsung\b/i.test(model)?'Samsung':/^Motorola\b/i.test(model)?'Motorola':/^(Xiaomi|Redmi|POCO)\b/i.test(model)?'Xiaomi':null;
+  const androidBrand=/^Samsung\b/i.test(model)?'Samsung':/^Motorola\b/i.test(model)?'Motorola':/^(Xiaomi|Redmi|POCO)\b/i.test(model)?'Xiaomi':/^Oukitel\b/i.test(model)?'Oukitel':null;
   const derivedBrand=androidBrand||(/^PS5\b/i.test(model)?'PlayStation':section.includes('SAMSUNG')?'Samsung':section.includes('MOTOROLA')?'Motorola':section.includes('XIAOMI')||section.includes('POCO')?'Xiaomi':null);
   const p={id,brand:derivedBrand||categories[category],model,capacity,color,state,battery:old?.battery??null,price,currency:'USD',availability:'consultar',offer:false,image:photo,publicNotes:notes.join(' '),priceARS:amount(ars),installments3:amount(q3),installments6:amount(q6)};if(ram)p.ram=ram;products.push(p);
  }

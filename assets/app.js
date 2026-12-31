@@ -93,7 +93,7 @@
        filter === 'watch' ? p.model.startsWith('Apple Watch') :
        filter === 'airpods' ? p.model.startsWith('AirPods') :
        filter === 'accessories' ? /^(Apple Pencil|Magic |AirTag|Cable |Cargador |PS5)/i.test(p.model) :
-       filter === 'android' ? ['Samsung', 'Motorola', 'Xiaomi'].includes(p.brand) :
+       filter === 'android' ? ['Samsung', 'Motorola', 'Xiaomi', 'Oukitel'].includes(p.brand) :
        filter === 'iphone' ? p.model.startsWith('iPhone') :
        p.brand === brandFilters[filter] && (filter !== 'apple' || (p.state === 'nuevo' && p.model.startsWith('iPhone'))))
     ) && query.split(/\s+/).filter(Boolean).every(term => searchText([p.brand, p.model, p.capacity, p.ram, p.color].join(' ')).includes(searchText(term))));

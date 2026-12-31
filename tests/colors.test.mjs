@@ -60,3 +60,13 @@ test('Apple Watch tiene filtro propio y muestra tamaño y correa',()=>{
  const app=boot('#equipos/watch',sample);assert.ok(app.node('product-grid').innerHTML.includes(watch.model));assert.ok(!app.node('product-grid').innerHTML.includes(other.model));
  assert.ok(boot('#producto/'+watch.id,sample).node('product-detail').innerHTML.includes('Tamaño y correa'));
 });
+
+
+test('el filtro Android incluye Oukitel y conserva la consulta del equipo',()=>{
+ const base={state:'nuevo',capacity:'128 GB',currency:'USD',color:'',image:'',price:190};
+ const oukitel={...base,id:'oukitel-fixture',brand:'Oukitel',model:'Oukitel C17'};
+ const iphone={...base,id:'iphone-fixture',brand:'Apple',model:'iPhone 16'};
+ const app=boot('#equipos/android',{products:[oukitel,iphone]});
+ const html=app.node('product-grid').innerHTML;
+ assert.ok(html.includes('Oukitel C17'));assert.ok(!html.includes('iPhone 16'));assert.ok(html.includes('data-product-contact="oukitel-fixture"'));
+});
